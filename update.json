@@ -1,22 +1,20 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0-beta2",
-  "apk": "apk/CFE-Monitor-1.0-beta2.apk",
-  "size": 1529439,
-  "sha256": "7692d99c14592505136164c086fdc9952ca9f015ec67218b4db2e366347dbf51",
+  "versionCode": 3,
+  "versionName": "1.0-beta2.1",
+  "apk": "apk/CFE-Monitor-1.0-beta2.1.apk",
+  "size": 1545919,
+  "sha256": "fe595063982808348d29ca566ab55c660c55712c608044a11e720e4ae0fef7ef",
   "minSdk": 26,
   "notes": [
-    "Rekod trip automatik dengan graf dan main semula",
-    "Pemasa pecutan 0–60, 0–100 dan 80–120 km/h",
-    "Pembantu turbo semasa enjin masih sejuk dan selepas boost tinggi",
-    "Pilihan Bahasa Melayu dan English",
-    "Susun atur melintang untuk player Android kereta"
+    "Update dalam app: semak, muat turun dan pasang versi baharu terus dari app",
+    "Setiap fail disemak dahulu: saiz, cap jari dan tandatangan mesti sepadan",
+    "Notis update tidak dipaparkan semasa kereta bergerak atau trip sedang direkod",
+    "Akses internet diperlukan untuk update sahaja. Data kereta tidak dihantar"
   ],
   "notesEn": [
-    "Automatic trip recording with graphs and replay",
-    "Acceleration timer for 0–60, 0–100 and 80–120 km/h",
-    "Turbo helper for a cold engine and after high boost",
-    "Bahasa Melayu and English",
-    "Landscape layout for Android car players"
+    "In-app updates: check for, download and install new versions from the app itself",
+    "Every file is checked first: its size, checksum and signature must match",
+    "No update notice while the car is moving or a trip is being recorded",
+    "Internet access is used for updates only. No car data is sent"
   ]
 }
