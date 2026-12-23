@@ -1,0 +1,22 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0-beta2",
+  "apk": "apk/CFE-Monitor-1.0-beta2.apk",
+  "size": 1529439,
+  "sha256": "7692d99c14592505136164c086fdc9952ca9f015ec67218b4db2e366347dbf51",
+  "minSdk": 26,
+  "notes": [
+    "Rekod trip automatik dengan graf dan main semula",
+    "Pemasa pecutan 0–60, 0–100 dan 80–120 km/h",
+    "Pembantu turbo semasa enjin masih sejuk dan selepas boost tinggi",
+    "Pilihan Bahasa Melayu dan English",
+    "Susun atur melintang untuk player Android kereta"
+  ],
+  "notesEn": [
+    "Automatic trip recording with graphs and replay",
+    "Acceleration timer for 0–60, 0–100 and 80–120 km/h",
+    "Turbo helper for a cold engine and after high boost",
+    "Bahasa Melayu and English",
+    "Landscape layout for Android car players"
+  ]
+}
