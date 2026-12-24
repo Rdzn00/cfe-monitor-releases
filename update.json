@@ -1,22 +1,24 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0-beta3",
-  "apk": "apk/CFE-Monitor-1.0-beta3.apk",
+  "versionCode": 5,
+  "versionName": "1.0-beta3.1",
+  "apk": "apk/CFE-Monitor-1.0-beta3.1.apk",
   "size": 1578687,
-  "sha256": "569e00d1f4fc06a0ddf87f02fdd24d8d75b287b8cd56a69d9b9d427fe5d355b9",
+  "sha256": "ddec86444a22f4a05972f1558bfce0fd33dbb85e0ffa2db450f67fd3ddd0bca0",
   "minSdk": 26,
   "notes": [
-    "Mod NA: pilih CFE Turbo atau NA. Dashboard, page dan panduan enjin menyesuaikan diri dengan pilihan anda",
-    "Kos minyak dalam RM: kos setiap trip, sen setiap km dan jumlah bulanan, berdasarkan harga seliter yang anda masukkan",
-    "Anggaran minyak boleh dibetulkan menggunakan resit antara dua isian tangki penuh",
-    "Peringatan servis untuk minyak enjin, minyak CVT dan plug, mengikut jarak atau tempoh",
-    "Unit gauge tidak lagi terpotong pada skrin player 1024x600"
+    "Unit guna minyak: pilih km/L atau L/100km",
+    "Unit boost turbo: pilih bar atau psi",
+    "Tekan gauge minyak atau boost sekali untuk menukar unit, atau pilih dalam Tetapan, bahagian Unit",
+    "Tahan gauge tersebut untuk mengubah gaya atau saiz, atau membuangnya. Gauge lain masih dibuka dengan sekali tekan",
+    "Purata trip, rekod trip dan pemasa pecutan memaparkan unit yang anda pilih",
+    "Dibetulkan: muat turun update kini boleh dibatalkan dan dimulakan semula dengan selamat semasa internet perlahan"
   ],
   "notesEn": [
-    "NA mode: choose CFE Turbo or NA. The dashboard, pages and engine guide adapt to your choice",
-    "Fuel cost in RM: cost of every trip, sen per km and a monthly total, based on the price per litre you enter",
-    "The fuel estimate can be corrected with a receipt between two full tanks",
-    "Service reminders for engine oil, CVT fluid and spark plugs, by distance or time",
-    "Gauge units are no longer cut off on 1024x600 head unit screens"
+    "Fuel economy unit: choose km/L or L/100km",
+    "Turbo boost unit: choose bar or psi",
+    "Tap the fuel economy or boost gauge once to change its unit, or choose it in Settings under Units",
+    "Hold either gauge to change its style or size, or to remove it. Other gauges still open with a single tap",
+    "Trip averages, trip records and the acceleration timer show the unit you choose",
+    "Fixed: an update download can now be stopped and started again safely on a slow connection"
   ]
 }

@@ -4,6 +4,28 @@ Versi terkini di bahagian atas. Setiap versi boleh dipasang terus di atas versi 
 
 > ⚠️ Semua versi beta telah diuji dengan ujian automatik, emulator dan kereta simulasi, tetapi **belum diuji pada kereta sebenar**.
 
+## 1.0-beta3.1
+
+**24 Disember 2026** | [Muat turun APK](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.1.apk)
+
+![Beta 3.1: km/L atau L/100km, bar atau psi](gambar/beta3.1.png)
+
+### ⛽ Unit pilihan anda
+
+- Guna minyak dalam km/L atau L/100km, dan boost turbo dalam bar atau psi.
+- Unit ditukar dengan menekan gauge tersebut sekali, atau melalui **Tetapan → Unit**.
+- Purata trip, rekod trip dan pemasa pecutan memaparkan unit yang dipilih.
+- Puncak boost dalam senarai trip dan larian kini dipaparkan bersama unitnya.
+- Fail CSV kekal dalam L/100km dan bar, supaya rekod lama dan baharu boleh dibandingkan.
+
+### 👆 Perubahan cara guna
+
+- Pada page pilihan anda, tahan gauge minyak atau boost untuk mengubah gaya atau saiz, atau membuangnya. Gauge lain masih dibuka dengan sekali tekan.
+
+### 🔄 Pembetulan
+
+- Muat turun update yang dibatalkan semasa internet perlahan tidak lagi merosakkan muat turun seterusnya.
+
 ## 1.0-beta3
 
 **24 Disember 2026** | [Muat turun APK](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.apk)
@@ -12,6 +34,8 @@ Versi terkini di bahagian atas. Setiap versi boleh dipasang terus di atas versi 
 
 ### 🚗 Mod NA
 
+![Page Utama untuk enjin CFE Turbo di sebelah page Utama untuk enjin NA](gambar/beta3-enjin.png)
+
 - Pilihan enjin CFE Turbo atau NA pada kali pertama app dibuka, dan dalam Tetapan.
 - Untuk enjin NA, bar boost digantikan dengan beban enjin, page Turbo dengan page Minyak, dan pembantu turbo dengan panduan memanaskan enjin.
 - Graf trip, pemasa pecutan, mod demo dan anggaran minyak turut menyesuaikan diri dengan enjin yang dipilih.
@@ -19,11 +43,15 @@ Versi terkini di bahagian atas. Setiap versi boleh dipasang terus di atas versi 
 
 ### ⛽ Kos minyak dalam RM
 
+![Kos satu trip pada player kereta, dan jumlah kos bulanan pada telefon](gambar/beta3-kos.png)
+
 - Kos setiap trip, sen setiap km dan jumlah setiap bulan, berdasarkan harga seliter yang anda masukkan.
 - Trip lama mengekalkan harga pada hari trip itu direkod.
 - Anggaran boleh dibetulkan menggunakan resit antara dua isian tangki penuh. Angka resit yang terlalu jauh berbeza ditolak tanpa mengubah kiraan.
 
 ### 🔧 Peringatan servis
+
+![Senarai servis pada telefon, dan peringatan minyak enjin pada player kereta](gambar/beta3-servis.png)
 
 - Peringatan untuk minyak enjin, minyak CVT dan plug, mengikut jarak atau tempoh.
 - Jarak setiap trip ditambah pada odometer yang anda masukkan. Odometer boleh dibetulkan pada bila-bila masa.

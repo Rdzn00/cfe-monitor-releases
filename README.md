@@ -9,46 +9,47 @@ Repositori ini ialah tempat rasmi untuk memuat turun fail pemasangan (APK).
 > ⚠️ **Peringkat beta.** Aplikasi telah diuji dengan ujian automatik, emulator dan kereta simulasi, tetapi **belum diuji pada kereta sebenar**. Lakukan ujian pertama semasa kereta berhenti.
 
 <!-- versi -->
-## ⬇️ Versi terkini: 1.0-beta3
+## ⬇️ Versi terkini: 1.0-beta3.1
 
-**[Muat turun CFE-Monitor-1.0-beta3.apk](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.apk)** (1.6 MB, 24 Disember 2026)
+**[Muat turun CFE-Monitor-1.0-beta3.1.apk](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.1.apk)** (1.6 MB, 24 Disember 2026)
+
+![Beta 3.1: km/L atau L/100km, bar atau psi](gambar/beta3.1.png)
+
+### ⛽ Unit pilihan anda
+
+![Page Minyak pada player kereta dalam L/100km di sebelah page yang sama dalam km/L](gambar/beta3.1-unit.png)
+
+Dibina berdasarkan cadangan penguji:
+
+- **Guna minyak:** km/L atau L/100km.
+- **Boost turbo:** bar atau psi.
+
+Tekan gauge tersebut sekali untuk menukar unit, atau pilih dalam **Tetapan → Unit**. Pilihan anda digunakan pada semua page, purata trip, rekod trip dan pemasa pecutan.
+
+> 👆 **Perubahan cara guna:** pada page pilihan anda, **tahan** gauge minyak atau boost untuk mengubah gaya atau saiz, atau membuangnya. Gauge lain masih dibuka dengan sekali tekan.
+
+### 🔄 Muat turun update yang lebih stabil
+
+Muat turun yang dibatalkan semasa internet perlahan tidak lagi mengganggu muat turun seterusnya.
+
+### 🚗 Turut tersedia sejak Beta 3
 
 ![Beta 3: Mod NA, kos minyak dalam RM dan peringatan servis](gambar/beta3.png)
 
-### 🚗 Mod NA
-
-![Page Utama untuk enjin CFE Turbo di sebelah page Utama untuk enjin NA](gambar/beta3-enjin.png)
-
-Pilih **CFE Turbo** atau **NA** pada kali pertama app dibuka. Pilihan ini boleh ditukar pada bila-bila masa dalam Tetapan. Untuk enjin NA:
-
-- Bar boost digantikan dengan beban enjin dan guna minyak semasa.
-- Page Turbo digantikan dengan page Minyak.
-- Pembantu turbo digantikan dengan panduan memanaskan enjin.
-
-### ⛽ Kos minyak dalam RM
-
-![Kos satu trip pada player kereta, dan jumlah kos bulanan pada telefon](gambar/beta3-kos.png)
-
-Masukkan harga minyak seliter dalam **Rekod → Kos & servis**. App memaparkan kos setiap trip, sen setiap km dan jumlah bulanan. Angka ini ialah anggaran daripada data ECU, dan boleh dibetulkan menggunakan resit antara dua isian tangki penuh.
-
-### 🔧 Peringatan servis
-
-![Senarai servis pada telefon, dan peringatan minyak enjin pada player kereta](gambar/beta3-servis.png)
-
-Masukkan odometer sekali, dan app menambah jarak setiap trip. Peringatan dipaparkan apabila minyak enjin, minyak CVT atau plug hampir perlu ditukar, mengikut jarak atau tempoh. Ia tidak muncul semasa kereta bergerak.
+Mod NA, kos minyak dalam RM dan peringatan servis. Butiran penuh ada dalam sejarah perubahan.
 
 📋 **[Senarai penuh perubahan](CHANGELOG.md)**
 
 <details><summary>Semak ketulenan fail (SHA-256)</summary>
 
-`569e00d1f4fc06a0ddf87f02fdd24d8d75b287b8cd56a69d9b9d427fe5d355b9`
+`ddec86444a22f4a05972f1558bfce0fd33dbb85e0ffa2db450f67fd3ddd0bca0`
 
 </details>
 <!-- /versi -->
 
 ## 🏁 Fungsi utama
 
-- **Dashboard masa nyata:** RPM, kelajuan, boost atau beban enjin, suhu dan voltan bateri, dengan page serta gauge pilihan anda sendiri.
+- **Dashboard masa nyata:** RPM, kelajuan, boost atau beban enjin, suhu dan voltan bateri, dengan page, gauge dan unit pilihan anda sendiri.
 - **Rekod trip:** direkod secara automatik, dengan graf dan main semula.
 - **Pemasa pecutan:** 0–60, 0–100 dan 80–120 km/h.
 - **Kos minyak dan peringatan servis:** dikira daripada setiap trip anda.
@@ -68,7 +69,7 @@ Versi baharu boleh dipasang terus di atas versi lama. Page, tetapan dan rekod tr
 
 ## 🔄 Update
 
-**Pengguna 1.0-beta2.1:** Beta 3 ditawarkan dalam app. Jika notis belum muncul, tekan **Tetapan → Semak update**.
+**Pengguna 1.0-beta2.1 dan Beta 3:** Beta 3.1 ditawarkan dalam app. Jika notis belum muncul, tekan **Tetapan → Semak update**.
 
 **Pengguna 1.0-beta2 dan ke bawah:** pasang versi terkini secara manual **sekali sahaja** menggunakan pautan di atas. Jangan buang app lama, supaya data anda kekal.
 
