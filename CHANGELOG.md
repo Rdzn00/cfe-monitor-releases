@@ -1,0 +1,70 @@
+# 📋 Sejarah perubahan
+
+Versi terkini di bahagian atas. Setiap versi boleh dipasang terus di atas versi sebelumnya; page, tetapan dan rekod trip kekal.
+
+> ⚠️ Semua versi beta telah diuji dengan ujian automatik, emulator dan kereta simulasi, tetapi **belum diuji pada kereta sebenar**.
+
+## 1.0-beta3
+
+**24 Disember 2026** | [Muat turun APK](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.apk)
+
+![Beta 3: Mod NA, kos minyak dalam RM dan peringatan servis](gambar/beta3.png)
+
+### 🚗 Mod NA
+
+- Pilihan enjin CFE Turbo atau NA pada kali pertama app dibuka, dan dalam Tetapan.
+- Untuk enjin NA, bar boost digantikan dengan beban enjin, page Turbo dengan page Minyak, dan pembantu turbo dengan panduan memanaskan enjin.
+- Graf trip, pemasa pecutan, mod demo dan anggaran minyak turut menyesuaikan diri dengan enjin yang dipilih.
+- Page yang telah anda ubah sendiri tidak disentuh.
+
+### ⛽ Kos minyak dalam RM
+
+- Kos setiap trip, sen setiap km dan jumlah setiap bulan, berdasarkan harga seliter yang anda masukkan.
+- Trip lama mengekalkan harga pada hari trip itu direkod.
+- Anggaran boleh dibetulkan menggunakan resit antara dua isian tangki penuh. Angka resit yang terlalu jauh berbeza ditolak tanpa mengubah kiraan.
+
+### 🔧 Peringatan servis
+
+- Peringatan untuk minyak enjin, minyak CVT dan plug, mengikut jarak atau tempoh.
+- Jarak setiap trip ditambah pada odometer yang anda masukkan. Odometer boleh dibetulkan pada bila-bila masa.
+- Jarak servis asal boleh diubah, atau dimasukkan daripada pelekat servis bengkel.
+- Peringatan tidak dipaparkan semasa kereta bergerak.
+
+### ✨ Penambahbaikan
+
+- Papan nombor bersaiz besar, supaya papan kekunci player tidak menutup skrin.
+- Unit gauge tidak lagi terpotong pada skrin player 1024x600.
+
+## 1.0-beta2.1
+
+**23 Disember 2026** | [Muat turun APK](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta2.1.apk)
+
+### 🔄 Update dalam app
+
+- App menyemak versi baharu apabila dibuka dengan sambungan internet, atau melalui **Tetapan → Semak update**.
+- Saiz, cap jari dan tandatangan setiap fail disemak sebelum pemasangan dibuka.
+- Notis update tidak dipaparkan semasa kereta bergerak atau trip sedang direkod.
+- Akses internet digunakan untuk update sahaja. Data kereta tidak dihantar.
+
+Pengguna versi 1.0-beta2 dan ke bawah perlu memasang versi yang lebih baharu secara manual sekali sahaja.
+
+## 1.0-beta2
+
+**23 Disember 2026** | [Muat turun APK](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta2.apk)
+
+- **📈 Rekod trip:** bermula dan tamat secara automatik mengikut enjin, dengan graf, main semula dan eksport CSV.
+- **🏁 Pemasa pecutan:** 0–60, 0–100 dan 80–120 km/h, dengan perbandingan larian terbaik.
+- **🌀 Pembantu turbo:** had RPM semasa enjin sejuk, dan kiraan detik sebelum enjin dimatikan.
+- **🌐 Bahasa:** Bahasa Melayu dan English, termasuk 143 kod fault.
+- **📺 Player kereta:** susun atur melintang untuk skrin 800x480 hingga 1280x720.
+- **🔔 Amaran:** kini berbunyi juga semasa app merekod di belakang app lain.
+
+## 1.0-beta1
+
+**23 Disember 2026** | Versi pertama
+
+- Sambungan ELM327 Bluetooth, dengan sambungan semula secara automatik.
+- Page Utama dan sehingga 10 page pilihan sendiri: 29 data, 6 gaya gauge, 3 saiz dan 3 tema.
+- Kod fault dengan maksud dalam Bahasa Melayu.
+- Amaran suhu coolant, suhu intake dan voltan bateri.
+- Ujian adapter, meter FPS dan mod demo.

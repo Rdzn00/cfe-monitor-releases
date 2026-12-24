@@ -1,20 +1,22 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0-beta2.1",
-  "apk": "apk/CFE-Monitor-1.0-beta2.1.apk",
-  "size": 1545919,
-  "sha256": "fe595063982808348d29ca566ab55c660c55712c608044a11e720e4ae0fef7ef",
+  "versionCode": 4,
+  "versionName": "1.0-beta3",
+  "apk": "apk/CFE-Monitor-1.0-beta3.apk",
+  "size": 1578687,
+  "sha256": "569e00d1f4fc06a0ddf87f02fdd24d8d75b287b8cd56a69d9b9d427fe5d355b9",
   "minSdk": 26,
   "notes": [
-    "Update dalam app: semak, muat turun dan pasang versi baharu terus dari app",
-    "Setiap fail disemak dahulu: saiz, cap jari dan tandatangan mesti sepadan",
-    "Notis update tidak dipaparkan semasa kereta bergerak atau trip sedang direkod",
-    "Akses internet diperlukan untuk update sahaja. Data kereta tidak dihantar"
+    "Mod NA: pilih CFE Turbo atau NA. Dashboard, page dan panduan enjin menyesuaikan diri dengan pilihan anda",
+    "Kos minyak dalam RM: kos setiap trip, sen setiap km dan jumlah bulanan, berdasarkan harga seliter yang anda masukkan",
+    "Anggaran minyak boleh dibetulkan menggunakan resit antara dua isian tangki penuh",
+    "Peringatan servis untuk minyak enjin, minyak CVT dan plug, mengikut jarak atau tempoh",
+    "Unit gauge tidak lagi terpotong pada skrin player 1024x600"
   ],
   "notesEn": [
-    "In-app updates: check for, download and install new versions from the app itself",
-    "Every file is checked first: its size, checksum and signature must match",
-    "No update notice while the car is moving or a trip is being recorded",
-    "Internet access is used for updates only. No car data is sent"
+    "NA mode: choose CFE Turbo or NA. The dashboard, pages and engine guide adapt to your choice",
+    "Fuel cost in RM: cost of every trip, sen per km and a monthly total, based on the price per litre you enter",
+    "The fuel estimate can be corrected with a receipt between two full tanks",
+    "Service reminders for engine oil, CVT fluid and spark plugs, by distance or time",
+    "Gauge units are no longer cut off on 1024x600 head unit screens"
   ]
 }
