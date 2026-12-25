@@ -6,43 +6,48 @@ Aplikasi Android yang menukar telefon atau player kereta anda kepada dashboard m
 
 Repositori ini ialah tempat rasmi untuk memuat turun fail pemasangan (APK).
 
-> ⚠️ **Peringkat beta.** Aplikasi telah diuji dengan ujian automatik, emulator dan kereta simulasi, tetapi **belum diuji pada kereta sebenar**. Lakukan ujian pertama semasa kereta berhenti.
+> ⚠️ **Peringkat beta.** Aplikasi telah diuji dengan ujian automatik, emulator dan kereta simulasi. Penguji telah menunjukkan Beta 3.1 berfungsi pada **sebuah Perodua Alza 1.5** dan **sebuah Proton Suprima S turbo**. Lakukan ujian pertama semasa kereta berhenti.
 
 <!-- versi -->
-## ⬇️ Versi terkini: 1.0-beta3.1
+## ⬇️ Versi terkini: 1.0-beta3.2
 
-**[Muat turun CFE-Monitor-1.0-beta3.1.apk](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.1.apk)** (1.6 MB, 24 Disember 2026)
+**[Muat turun CFE-Monitor-1.0-beta3.2.apk](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.2.apk)** (1.6 MB, 25 Disember 2026)
 
-![Beta 3.1: km/L atau L/100km, bar atau psi](gambar/beta3.1.png)
+![Beta 3.2: amaran kelajuan dan boost pada player kereta, dan tetapannya pada telefon](gambar/beta3.2.png)
 
-### ⛽ Unit pilihan anda
+### 🚨 Amaran kelajuan dan boost
 
-![Page Minyak pada player kereta dalam L/100km di sebelah page yang sama dalam km/L](gambar/beta3.1-unit.png)
+Tetapkan had anda sendiri dalam **Tetapan → Amaran pilihan**. Kedua-dua amaran dimatikan pada asalnya.
 
-Dibina berdasarkan cadangan penguji:
+- **Had kelajuan**, contohnya 110 km/h.
+- **Had boost** dalam bar atau psi, untuk enjin turbo.
 
-- **Guna minyak:** km/L atau L/100km.
-- **Boost turbo:** bar atau psi.
+Apabila had dicapai, bar kuning dan tiga bip pendek muncul selama 4 saat. Amaran enjin sentiasa didahulukan.
 
-Tekan gauge tersebut sekali untuk menukar unit, atau pilih dalam **Tetapan → Unit**. Pilihan anda digunakan pada semua page, purata trip, rekod trip dan pemasa pecutan.
+### 🔌 Adapter murah lebih serasi
 
-> 👆 **Perubahan cara guna:** pada page pilihan anda, **tahan** gauge minyak atau boost untuk mengubah gaya atau saiz, atau membuangnya. Gauge lain masih dibuka dengan sekali tekan.
+App kini meminta data dalam saiz yang lebih mudah dikendalikan oleh adapter ELM327 murah, dan menguji keupayaan adapter semasa menyambung.
 
-### 🔄 Muat turun update yang lebih stabil
+### 📺 Lebih kemas pada player Android
 
-Muat turun yang dibatalkan semasa internet perlahan tidak lagi mengganggu muat turun seterusnya.
+Bar sistem player kekal tersorok semasa tetapan gauge atau **Tambah page** dibuka, dan notifikasi amaran tidak lagi menutup dashboard.
 
-### 🚗 Turut tersedia sejak Beta 3
+### 🔄 Pembetulan dan laporan
+
+- Ujian adapter yang terganggu tidak lagi meninggalkan angka "0.0 bacaan sesaat".
+- **Salin laporan** kini memuatkan perbualan dengan adapter, supaya masalah sambungan lebih mudah dikenal pasti.
+
+### 🚗 Turut tersedia sejak versi terdahulu
 
 ![Beta 3: Mod NA, kos minyak dalam RM dan peringatan servis](gambar/beta3.png)
 
-Mod NA, kos minyak dalam RM dan peringatan servis. Butiran penuh ada dalam sejarah perubahan.
+Mod NA, kos minyak dalam RM, peringatan servis, dan unit pilihan km/L, L/100km, bar atau psi. Butiran penuh ada dalam sejarah perubahan.
 
 📋 **[Senarai penuh perubahan](CHANGELOG.md)**
 
 <details><summary>Semak ketulenan fail (SHA-256)</summary>
 
-`ddec86444a22f4a05972f1558bfce0fd33dbb85e0ffa2db450f67fd3ddd0bca0`
+`1e62a286c9cc57461dd1834afd768ff20da1bbd5f248ebd152abb846558d38e0`
 
 </details>
 <!-- /versi -->
@@ -54,6 +59,7 @@ Mod NA, kos minyak dalam RM dan peringatan servis. Butiran penuh ada dalam sejar
 - **Pemasa pecutan:** 0–60, 0–100 dan 80–120 km/h.
 - **Kos minyak dan peringatan servis:** dikira daripada setiap trip anda.
 - **Pembantu turbo:** panduan semasa enjin masih sejuk dan selepas boost tinggi.
+- **Amaran pilihan:** had kelajuan dan boost yang anda tetapkan sendiri.
 - **Kod fault:** baca dan fahami kod daripada ECU.
 - **Bahasa Melayu dan English**, dengan susun atur melintang untuk player kereta.
 
@@ -69,7 +75,7 @@ Versi baharu boleh dipasang terus di atas versi lama. Page, tetapan dan rekod tr
 
 ## 🔄 Update
 
-**Pengguna 1.0-beta2.1 dan Beta 3:** Beta 3.1 ditawarkan dalam app. Jika notis belum muncul, tekan **Tetapan → Semak update**.
+**Pengguna 1.0-beta2.1, Beta 3 dan Beta 3.1:** Beta 3.2 ditawarkan dalam app. Jika notis belum muncul, tekan **Tetapan → Semak update**.
 
 **Pengguna 1.0-beta2 dan ke bawah:** pasang versi terkini secara manual **sekali sahaja** menggunakan pautan di atas. Jangan buang app lama, supaya data anda kekal.
 
@@ -81,7 +87,7 @@ Android meminta kebenaran memasang pada kali pertama dan mungkin menutup app. Bu
 
 - Android 8 ke atas, dengan Bluetooth yang boleh pair dengan adapter. Sesetengah player kereta hanya membenarkan pair dengan telefon.
 - Adapter ELM327 jenis **Bluetooth biasa**. Adapter BLE dan WiFi belum disokong.
-- Dibina untuk Proton Preve dan Suprima S, turbo (CFE) atau NA. Kereta OBD2 lain mungkin berfungsi dengan data standard, tetapi belum diuji.
+- Dibina untuk Proton Preve dan Suprima S, turbo (CFE) atau NA. Kereta OBD2 lain mungkin berfungsi dengan data standard; setakat ini sebuah Perodua Alza 1.5 telah dilaporkan berfungsi.
 
 ## 🛡️ Keselamatan dan privasi
 
@@ -94,7 +100,7 @@ Android meminta kebenaran memasang pada kali pertama dan mungkin menutup app. Bu
 
 ## 💬 Maklum balas
 
-Buka page **Adapter**, tunggu ujian selesai, kemudian tekan **Salin laporan** dan hantar dalam kumpulan penguji. Laporan itu tidak mengandungi nama, nombor plat atau alamat Bluetooth.
+Buka page **Adapter**, tunggu ujian selesai, kemudian tekan **Salin laporan** dan hantar dalam kumpulan penguji. Laporan itu memuatkan maklumat adapter, data yang disokong oleh ECU dan perbualan terakhir dengan adapter, tanpa nama, nombor plat atau alamat Bluetooth.
 
 ---
 

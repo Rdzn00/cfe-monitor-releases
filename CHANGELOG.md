@@ -2,7 +2,38 @@
 
 Versi terkini di bahagian atas. Setiap versi boleh dipasang terus di atas versi sebelumnya; page, tetapan dan rekod trip kekal.
 
-> ⚠️ Semua versi beta telah diuji dengan ujian automatik, emulator dan kereta simulasi, tetapi **belum diuji pada kereta sebenar**.
+> ⚠️ Semua versi beta telah diuji dengan ujian automatik, emulator dan kereta simulasi. Penguji telah menunjukkan Beta 3.1 berfungsi pada sebuah Perodua Alza 1.5 dan sebuah Proton Suprima S turbo. Lakukan ujian pertama semasa kereta berhenti.
+
+## 1.0-beta3.2
+
+**25 Disember 2026** | [Muat turun APK](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.2.apk)
+
+![Beta 3.2: amaran kelajuan dan boost pada player kereta, dan tetapannya pada telefon](gambar/beta3.2.png)
+
+### 🚨 Amaran kelajuan dan boost
+
+- Tetapkan had kelajuan dan had boost anda sendiri dalam **Tetapan → Amaran pilihan**. Kedua-duanya dimatikan pada asalnya.
+- Apabila had dicapai, bar kuning dan tiga bip pendek muncul selama 4 saat, kemudian senyap sendiri. Angka tersebut kekal merah selagi melebihi had.
+- Had boost mengikut unit pilihan anda, bar atau psi. Amaran boost hanya tersedia untuk enjin turbo.
+- Amaran enjin, seperti suhu coolant, sentiasa didahulukan dengan skrin merah dan bunyi yang berbeza.
+
+### 🔌 Adapter murah lebih serasi
+
+- App kini meminta data dalam saiz yang lebih mudah dikendalikan oleh adapter ELM327 murah.
+- Keupayaan adapter diuji semasa menyambung, supaya adapter yang baik mengekalkan kelajuannya.
+- Adapter yang tidak menjawab arahan pilihan tidak lagi menggagalkan sambungan.
+
+### 📺 Lebih kemas pada player Android
+
+- Bar sistem player kekal tersorok semasa tetapan gauge, **Tambah page** atau helaian lain dibuka, jadi page tidak lagi teranjak.
+- Pada Android 10 ke bawah, page kini menggunakan skrin penuh tanpa jalur kosong di bahagian atas dan bawah.
+- Notifikasi amaran tidak lagi timbul di atas dashboard semasa app sedang dibuka. Semasa app lain digunakan, notifikasi itu masih muncul.
+- Ayat Bahasa Melayu dalam app telah dikemaskan supaya lebih jelas dan konsisten.
+
+### 🔄 Pembetulan dan laporan
+
+- Ujian adapter yang terganggu tidak lagi meninggalkan angka "0.0 bacaan sesaat". App memaklumkan bahawa adapter sempat senyap dan boleh diuji semula.
+- **Salin laporan** kini memuatkan perbualan dengan adapter, supaya masalah sambungan lebih mudah dikenal pasti. Laporan tidak mengandungi nama, nombor plat atau alamat Bluetooth.
 
 ## 1.0-beta3.1
 
