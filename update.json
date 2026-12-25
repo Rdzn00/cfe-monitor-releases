@@ -1,22 +1,24 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0-beta3.2",
-  "apk": "apk/CFE-Monitor-1.0-beta3.2.apk",
-  "size": 1595071,
-  "sha256": "1e62a286c9cc57461dd1834afd768ff20da1bbd5f248ebd152abb846558d38e0",
+  "versionCode": 7,
+  "versionName": "1.0-beta3.3",
+  "apk": "apk/CFE-Monitor-1.0-beta3.3.apk",
+  "size": 1595295,
+  "sha256": "57892fc2ed76f0c2716ab8ea080f04e0541595eb79329268661d6b18568b517c",
   "minSdk": 26,
   "notes": [
-    "Amaran kelajuan dan boost pada had pilihan anda. Hidupkan dalam Tetapan, bahagian Amaran pilihan",
-    "Sambungan lebih serasi dengan adapter ELM327 murah",
-    "Bar sistem player kekal tersorok semasa tetapan gauge atau Tambah page dibuka",
-    "Ujian adapter yang terganggu tidak lagi meninggalkan angka 0.0 bacaan sesaat",
-    "Salin laporan kini memuatkan perbualan dengan adapter, untuk memudahkan bantuan"
+    "Dibetulkan: coolant, kelajuan dan throttle tidak lagi hilang pada kereta yang tidak menjawab tiga bacaan serentak",
+    "Amaran enjin terlalu panas kini kekal aktif pada kereta tersebut",
+    "App menguji berapa bacaan serentak yang dijawab oleh kereta anda semasa menyambung",
+    "Pembukaan app baharu dengan animasi dial. Sentuh skrin untuk melangkaunya",
+    "Dibetulkan: angka FPS tidak lagi berganda pada sesetengah telefon",
+    "Salin laporan kini menyatakan bacaan yang perlu diminta secara berasingan"
   ],
   "notesEn": [
-    "Speed and boost alerts at limits of your own. Switch them on in Settings, under Your own alerts",
-    "Works better with low-cost ELM327 adapters",
-    "The head unit's system bar stays hidden while gauge settings or Add page is open",
-    "An interrupted adapter test no longer leaves 0.0 readings a second behind",
-    "Copy report now includes the exchange with the adapter, which makes it easier to help"
+    "Fixed: coolant, speed and throttle no longer go blank on cars that do not answer three readings at once",
+    "The overheating alert now stays active on those cars",
+    "While connecting, the app tests how many readings your car answers at once",
+    "New opening animation with the dial. Touch the screen to skip it",
+    "Fixed: the FPS figure is no longer doubled on some phones",
+    "Copy report now says which readings have to be requested separately"
   ]
 }

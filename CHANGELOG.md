@@ -4,6 +4,34 @@ Versi terkini di bahagian atas. Setiap versi boleh dipasang terus di atas versi 
 
 > ⚠️ Semua versi beta telah diuji dengan ujian automatik, emulator dan kereta simulasi. Penguji telah menunjukkan Beta 3.1 berfungsi pada sebuah Perodua Alza 1.5 dan sebuah Proton Suprima S turbo. Lakukan ujian pertama semasa kereta berhenti.
 
+## 1.0-beta3.3
+
+**26 Disember 2026** | [Muat turun APK](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.3.apk)
+
+![Pembukaan baharu CFE Monitor pada player kereta dan telefon](gambar/beta3.3.gif)
+
+### 🌡️ Pembetulan bacaan coolant dan amarannya
+
+- Coolant, kelajuan, throttle dan suhu udara masuk tidak lagi hilang pada kereta yang menjawab dua bacaan serentak tetapi tidak menjawab tiga. Sebelum ini, bacaan tersebut kerap menjadi "––".
+- Amaran enjin terlalu panas kini kekal aktif pada kereta tersebut. Sebelum ini, amaran itu senyap selama bacaan coolant kosong.
+- App menguji berapa bacaan serentak yang dijawab oleh kereta semasa menyambung. Kereta yang menjawab tiga bacaan mengekalkan kelajuannya.
+- Bacaan yang tidak dijawab bersama bacaan lain terus diminta semula secara berasingan.
+
+Pembaikan ini berdasarkan laporan seorang penguji CFE Turbo, dan telah diuji dengan kereta simulasi yang meniru laporan tersebut. Ia belum diuji pada kereta sebenar.
+
+### ✨ Pembukaan baharu
+
+- Logo menyala, bilah dial terbuka sehingga zon merah, kemudian dial dan logo bergerak ke kedudukannya pada dashboard. Animasi ini mengikut warna dial pilihan anda.
+- Animasi dimainkan sekali setiap kali app dimulakan. Sambungan ke adapter berjalan pada masa yang sama.
+- Sentuh skrin untuk melangkaunya. Amaran enjin juga menamatkannya serta-merta.
+- Animasi tidak dimainkan jika animasi dimatikan dalam tetapan Android.
+
+### 🔄 Pembetulan dan laporan
+
+- Angka FPS tidak lagi berganda pada telefon yang melaporkan setiap frame dua kali, contohnya 240 fps pada skrin 120 Hz.
+- Baris FPS kini dipaparkan dalam English apabila app menggunakan English.
+- **Salin laporan** kini menyatakan had bacaan serentak dan bacaan yang perlu diminta secara berasingan.
+
 ## 1.0-beta3.2
 
 **25 Disember 2026** | [Muat turun APK](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.2.apk)

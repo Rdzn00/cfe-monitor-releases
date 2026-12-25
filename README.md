@@ -11,45 +11,41 @@ CFE Monitor boleh digunakan secara percuma. Jika bermanfaat, anda boleh [menyoko
 > ⚠️ **Peringkat beta.** Aplikasi telah diuji dengan ujian automatik, emulator dan kereta simulasi. Penguji telah menunjukkan Beta 3.1 berfungsi pada **sebuah Perodua Alza 1.5** dan **sebuah Proton Suprima S turbo**. Lakukan ujian pertama semasa kereta berhenti.
 
 <!-- versi -->
-## ⬇️ Versi terkini: 1.0-beta3.2
+## ⬇️ Versi terkini: 1.0-beta3.3
 
-**[Muat turun CFE-Monitor-1.0-beta3.2.apk](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.2.apk)** (1.6 MB, 25 Disember 2026)
+**[Muat turun CFE-Monitor-1.0-beta3.3.apk](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.3.apk)** (1.6 MB, 26 Disember 2026)
 
-![Beta 3.2: amaran kelajuan dan boost pada player kereta, dan tetapannya pada telefon](gambar/beta3.2.png)
+![Pembukaan baharu CFE Monitor pada player kereta dan telefon](gambar/beta3.3.gif)
 
-### 🚨 Amaran kelajuan dan boost
+### 🌡️ Pembetulan bacaan coolant dan amarannya
 
-Tetapkan had anda sendiri dalam **Tetapan → Amaran pilihan**. Kedua-dua amaran dimatikan pada asalnya.
+Sesetengah kereta hanya menjawab dua bacaan serentak. Pada kereta tersebut, coolant, kelajuan dan throttle boleh bertukar menjadi "––", dan amaran enjin terlalu panas tidak berbunyi selama coolant kosong.
 
-- **Had kelajuan**, contohnya 110 km/h.
-- **Had boost** dalam bar atau psi, untuk enjin turbo.
+- App kini **menguji berapa bacaan serentak** yang dijawab oleh kereta anda semasa menyambung.
+- Bacaan yang tidak dijawab terus **diminta semula secara berasingan**.
 
-Apabila had dicapai, bar kuning dan tiga bip pendek muncul selama 4 saat. Amaran enjin sentiasa didahulukan.
+Masalah ini ditemui melalui laporan seorang penguji CFE Turbo. Pembaikannya telah diuji dengan kereta simulasi yang meniru laporan tersebut, dan belum diuji pada kereta sebenar. Jika coolant masih menunjukkan "––" semasa enjin hidup, sila hantar **Salin laporan**.
 
-### 🔌 Adapter murah lebih serasi
+### ✨ Pembukaan baharu
 
-App kini meminta data dalam saiz yang lebih mudah dikendalikan oleh adapter ELM327 murah, dan menguji keupayaan adapter semasa menyambung.
-
-### 📺 Lebih kemas pada player Android
-
-Bar sistem player kekal tersorok semasa tetapan gauge atau **Tambah page** dibuka, dan notifikasi amaran tidak lagi menutup dashboard.
+Bilah dial menyala satu demi satu, kemudian terus menjadi dashboard anda. Animasi ini mengambil masa kira-kira 2 saat, dan sambungan ke adapter berjalan pada masa yang sama. Sentuh skrin untuk melangkaunya.
 
 ### 🔄 Pembetulan dan laporan
 
-- Ujian adapter yang terganggu tidak lagi meninggalkan angka "0.0 bacaan sesaat".
-- **Salin laporan** kini memuatkan perbualan dengan adapter, supaya masalah sambungan lebih mudah dikenal pasti.
+- Angka FPS tidak lagi berganda pada sesetengah telefon.
+- **Salin laporan** kini menyatakan bacaan yang perlu diminta secara berasingan.
 
 ### 🚗 Turut tersedia sejak versi terdahulu
 
-![Beta 3: Mod NA, kos minyak dalam RM dan peringatan servis](gambar/beta3.png)
+![Beta 3.2: amaran kelajuan dan boost pada player kereta, dan tetapannya pada telefon](gambar/beta3.2.png)
 
-Mod NA, kos minyak dalam RM, peringatan servis, dan unit pilihan km/L, L/100km, bar atau psi. Butiran penuh ada dalam sejarah perubahan.
+Amaran kelajuan dan boost, Mod NA, kos minyak dalam RM, peringatan servis, dan unit pilihan km/L, L/100km, bar atau psi. Butiran penuh ada dalam sejarah perubahan.
 
 📋 **[Senarai penuh perubahan](CHANGELOG.md)**
 
 <details><summary>Semak ketulenan fail (SHA-256)</summary>
 
-`1e62a286c9cc57461dd1834afd768ff20da1bbd5f248ebd152abb846558d38e0`
+`57892fc2ed76f0c2716ab8ea080f04e0541595eb79329268661d6b18568b517c`
 
 </details>
 <!-- /versi -->
@@ -77,7 +73,7 @@ Versi baharu boleh dipasang terus di atas versi lama. Page, tetapan dan rekod tr
 
 ## 🔄 Update
 
-**Pengguna 1.0-beta2.1, Beta 3 dan Beta 3.1:** Beta 3.2 ditawarkan dalam app. Jika notis belum muncul, tekan **Tetapan → Semak update**.
+**Pengguna 1.0-beta2.1 hingga Beta 3.2:** Beta 3.3 ditawarkan dalam app. Jika notis belum muncul, tekan **Tetapan → Semak update**.
 
 **Pengguna 1.0-beta2 dan ke bawah:** pasang versi terkini secara manual **sekali sahaja** menggunakan pautan di atas. Jangan buang app lama, supaya data anda kekal.
 
