@@ -6,6 +6,8 @@ Aplikasi Android yang menukar telefon atau player kereta anda kepada dashboard m
 
 Repositori ini ialah tempat rasmi untuk memuat turun fail pemasangan (APK).
 
+CFE Monitor boleh digunakan secara percuma. Jika bermanfaat, anda boleh [menyokong projek ini](#-sokong-projek).
+
 > ⚠️ **Peringkat beta.** Aplikasi telah diuji dengan ujian automatik, emulator dan kereta simulasi. Penguji telah menunjukkan Beta 3.1 berfungsi pada **sebuah Perodua Alza 1.5** dan **sebuah Proton Suprima S turbo**. Lakukan ujian pertama semasa kereta berhenti.
 
 <!-- versi -->
@@ -101,6 +103,16 @@ Android meminta kebenaran memasang pada kali pertama dan mungkin menutup app. Bu
 ## 💬 Maklum balas
 
 Buka page **Adapter**, tunggu ujian selesai, kemudian tekan **Salin laporan** dan hantar dalam kumpulan penguji. Laporan itu memuatkan maklumat adapter, data yang disokong oleh ECU dan perbualan terakhir dengan adapter, tanpa nama, nombor plat atau alamat Bluetooth.
+
+## ⛽ Sokong projek
+
+[![Isi tangki projek ini: sokong CFE Monitor di SociaBuzz](gambar/sokong.png)](https://sociabuzz.com/cfemonitor_/tribe)
+
+CFE Monitor dibangunkan oleh pemilik Preve dan boleh digunakan secara percuma. Sokongan anda membantu projek ini terus dibangunkan.
+
+**[Sokong di SociaBuzz](https://sociabuzz.com/cfemonitor_/tribe)**
+
+Sokongan adalah sukarela. Semua fungsi app boleh digunakan tanpa bayaran.
 
 ---
 
