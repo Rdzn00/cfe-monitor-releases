@@ -2,7 +2,52 @@
 
 Versi terkini di bahagian atas. Setiap versi boleh dipasang terus di atas versi sebelumnya; page, tetapan dan rekod trip kekal.
 
-> ⚠️ Semua versi beta telah diuji dengan ujian automatik, emulator dan kereta simulasi. Penguji telah menunjukkan Beta 3.1 berfungsi pada sebuah Perodua Alza 1.5 dan sebuah Proton Suprima S turbo. Lakukan ujian pertama semasa kereta berhenti.
+> ⚠️ Semua versi beta telah diuji dengan ujian automatik, emulator dan kereta simulasi. Penguji telah menggunakannya pada beberapa buah Proton Preve (CFE turbo dan NA), sebuah Proton Suprima S turbo dan sebuah Perodua Alza 1.5. Lakukan ujian pertama semasa kereta berhenti.
+
+## 1.0-beta3.4
+
+**28 Disember 2026** | [Muat turun APK](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.4.apk)
+
+![Beta 3.4: dashboard pada player melalui kabel USB, dan page Tetapan baharu pada telefon](gambar/beta3.4.png)
+
+### 🔌 Adapter kabel USB
+
+- Adapter ELM327 jenis kabel USB kini boleh disambungkan terus pada player atau telefon Android. Bluetooth tidak diperlukan.
+- Pasangkan kabel, buka **Sambung adapter**, kemudian pilih kabel tersebut. App mencari kelajuan kabel secara automatik dan mengingatinya.
+- Cip yang disokong: FTDI, CH340, CP210x, PL2303 dan CDC.
+- Jika kabel tercabut, semua bacaan terus menjadi "––". Selepas dipasang semula, app menyambung sendiri dan meneruskan trip yang sama.
+
+### ⚡ Bacaan lebih laju
+
+- Pada kereta yang mempunyai beberapa komputer, gauge kini membaca komputer enjin sahaja. Pada dua kereta penguji, bacaan meningkat kira-kira 40%: 5.1 kepada 7.4 dan 8.4 kepada 11.6 bacaan sesaat.
+- Kod fault masih dibaca daripada semua komputer.
+- App menyambung sehingga 4.6 saat lebih cepat pada adapter yang tidak menjawab tiga bacaan serentak.
+- Bacaan yang diasingkan kini dicuba bergabung semula, supaya kelajuan pulih selepas gangguan.
+
+### ⚙️ Page Tetapan baharu
+
+- Tetapan kini disusun dalam tujuh kumpulan: Umum, Paparan, Amaran enjin, Amaran pilihan, Pembantu turbo, Trip & player, serta Update & info. Setiap kumpulan muat dalam satu skrin pada saiz tulisan biasa.
+- Pada player, senarai kumpulan berada di kiri dan isinya di kanan.
+- Semua tetapan lama kekal, bersama nilai yang telah anda simpan.
+
+### 🔄 Pembetulan
+
+- Kelajuan dan bacaan lain tidak lagi hilang selama beberapa minit selepas sambungan lemah seketika.
+- Amaran enjin terlalu panas tidak lagi terhenti kerana coolant menunggu giliran pada adapter yang perlahan.
+- Senarai data tidak lagi kosong pada sesetengah adapter.
+- Satu jawapan yang tercicir semasa menyambung tidak lagi menjadikan bacaan perlahan sehingga sambungan tamat.
+
+### 💬 Laporan dan mesej
+
+- Butang **Salin laporan** kini berada di bahagian atas page Adapter, di sebelah **Uji semula**.
+- Laporan kini menyatakan jenis kabel USB, bilangan komputer kereta yang menjawab dan alamat setiap satu.
+- App memaklumkan apabila adapter tidak menjawab seperti ELM327, contohnya adapter yang dibuat untuk aplikasi pengeluarnya sahaja.
+
+### 🧪 Percubaan: K-line
+
+- Jika ECU tidak ditemui melalui carian biasa, app mencuba K-line (ISO 14230 dan ISO 9141-2) secara terus. Fungsi ini belum terbukti pada mana-mana kereta. Kereta yang memerlukan kod khas pengeluar masih tidak dapat dibaca.
+
+Kabel USB dan bacaan yang lebih laju telah dicuba oleh penguji pada kereta sebenar melalui versi percubaan. K-line, pembetulan di atas dan page Tetapan baharu telah diuji dengan kereta simulasi dan emulator sahaja.
 
 ## 1.0-beta3.3
 

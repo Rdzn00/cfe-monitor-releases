@@ -1,24 +1,28 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0-beta3.3",
-  "apk": "apk/CFE-Monitor-1.0-beta3.3.apk",
-  "size": 1595295,
-  "sha256": "57892fc2ed76f0c2716ab8ea080f04e0541595eb79329268661d6b18568b517c",
+  "versionCode": 10,
+  "versionName": "1.0-beta3.4",
+  "apk": "apk/CFE-Monitor-1.0-beta3.4.apk",
+  "size": 1662247,
+  "sha256": "b40f062d8fc54b8f2917d88026500584db177ce91c97a64a56ea23fbb4a6bd9c",
   "minSdk": 26,
   "notes": [
-    "Dibetulkan: coolant, kelajuan dan throttle tidak lagi hilang pada kereta yang tidak menjawab tiga bacaan serentak",
-    "Amaran enjin terlalu panas kini kekal aktif pada kereta tersebut",
-    "App menguji berapa bacaan serentak yang dijawab oleh kereta anda semasa menyambung",
-    "Pembukaan app baharu dengan animasi dial. Sentuh skrin untuk melangkaunya",
-    "Dibetulkan: angka FPS tidak lagi berganda pada sesetengah telefon",
-    "Salin laporan kini menyatakan bacaan yang perlu diminta secara berasingan"
+    "Baharu: adapter ELM327 jenis kabel USB boleh disambungkan terus pada player atau telefon Android",
+    "Bacaan lebih laju pada kereta yang mempunyai beberapa komputer, kerana gauge membaca komputer enjin sahaja",
+    "Page Tetapan baharu: tujuh kumpulan, tanpa perlu scroll",
+    "Butang Salin laporan kini di bahagian atas page Adapter",
+    "Dibetulkan: kelajuan tidak lagi hilang selama beberapa minit selepas sambungan lemah seketika",
+    "Dibetulkan: amaran enjin terlalu panas tidak lagi terhenti seketika pada adapter yang perlahan",
+    "Dibetulkan: senarai data kosong pada sesetengah adapter. Sambungan juga lebih cepat",
+    "Percubaan: K-line dicuba apabila ECU tidak ditemui melalui carian biasa"
   ],
   "notesEn": [
-    "Fixed: coolant, speed and throttle no longer go blank on cars that do not answer three readings at once",
-    "The overheating alert now stays active on those cars",
-    "While connecting, the app tests how many readings your car answers at once",
-    "New opening animation with the dial. Touch the screen to skip it",
-    "Fixed: the FPS figure is no longer doubled on some phones",
-    "Copy report now says which readings have to be requested separately"
+    "New: ELM327 adapters on a USB cable connect straight to an Android player or phone",
+    "Faster readings on cars with several computers, because the gauges now read the engine computer only",
+    "New Settings page: seven groups, no scrolling",
+    "The Copy report button is now at the top of the Adapter page",
+    "Fixed: speed no longer goes blank for minutes after a short spell of weak connection",
+    "Fixed: the overheating alarm no longer pauses for a while on slow adapters",
+    "Fixed: empty data list on some adapters. Connecting is faster too",
+    "Trial: K-line is tried when the usual search finds no ECU"
   ]
 }
