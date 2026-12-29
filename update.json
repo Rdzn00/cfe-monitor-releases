@@ -6,23 +6,15 @@
   "sha256": "e1854f5e3b3c9bb784210b8518d1e7ba7d833b345e768ce144a853a809249082",
   "minSdk": 26,
   "notes": [
-    "Page Peta: jalan di hadapan sentiasa ke atas dan jejak berwarna mengikut kelajuan. Arah jalan dibuka dalam Waze atau Google Maps",
-    "Page Media: kawal lagu daripada Spotify, YouTube Music dan app lain dengan butang besar",
-    "Empat rupa page Utama: Bilah, Dua dial, Lengkung dan Litar. Pilih di Tetapan, Paparan",
-    "Jam dan tarikh besar di bar atas, pada setiap page",
-    "Menu disorok semasa memandu supaya gauge memenuhi skrin. Boleh dimatikan di Tetapan, Paparan",
-    "Laporan online dan imbasan penuh, untuk membantu masalah dibaiki lebih cepat. Dihantar hanya dengan kebenaran anda",
-    "Notis senyap apabila kod fault aktif yang baharu ditemui",
-    "Muat turun kini 9.5 MB kerana app membawa enjin peta"
+    "Dua page baharu: Peta dan Media",
+    "Empat rupa page Utama, dengan jam dan tarikh besar",
+    "Laporan online, dihantar hanya dengan kebenaran anda",
+    "Imbasan penuh dan notis kod fault baharu"
   ],
   "notesEn": [
-    "Map page: the road ahead always points up, with a trail coloured by speed. Directions open in Waze or Google Maps",
-    "Media page: control music from Spotify, YouTube Music and other apps with large buttons",
-    "Four looks for the main page: Blades, Two dials, Arc and Track. Choose in Settings, Display",
-    "A large clock and date in the top bar, on every page",
-    "The menu hides while driving so that the gauges fill the screen. Can be turned off in Settings, Display",
-    "Online reports and a full scan, so that problems are fixed sooner. Sent only if you allow it",
-    "A silent notice when a new active fault code is found",
-    "The download is now 9.5 MB because the app carries a map engine"
+    "Two new pages: Map and Media",
+    "Four looks for the main page, with a large clock and date",
+    "Online reports, sent only if you allow it",
+    "Full scan and a notice for new fault codes"
   ]
 }
