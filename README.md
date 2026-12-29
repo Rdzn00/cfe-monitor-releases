@@ -8,59 +8,60 @@ Repositori ini ialah tempat rasmi untuk memuat turun fail pemasangan (APK).
 
 CFE Monitor boleh digunakan secara percuma. Jika bermanfaat, anda boleh [menyokong projek ini](#-sokong-projek).
 
-> ⚠️ **Peringkat beta.** Aplikasi telah diuji dengan ujian automatik, emulator dan kereta simulasi. Penguji telah menggunakannya pada **beberapa buah Proton Preve** (CFE turbo dan NA), **sebuah Proton Suprima S turbo** dan **sebuah Perodua Alza 1.5**. Lakukan ujian pertama semasa kereta berhenti.
+> ⚠️ **Peringkat beta.** Aplikasi telah diuji dengan ujian automatik, emulator dan kereta simulasi. Penguji telah menggunakannya pada **beberapa buah Proton Preve** (CFE turbo dan NA), **sebuah Proton Suprima S turbo**, **sebuah Proton X50** dan **Perodua Alza 1.5**. Lakukan ujian pertama semasa kereta berhenti.
 
 <!-- versi -->
-## ⬇️ Versi terkini: 1.0-beta3.4
+## ⬇️ Versi terkini: 1.0-beta3.5
 
-**[Muat turun CFE-Monitor-1.0-beta3.4.apk](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.4.apk)** (1.7 MB, 28 Disember 2026)
+**[Muat turun CFE-Monitor-1.0-beta3.5.apk](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.5.apk)** (9.5 MB, 29 Disember 2026)
 
-![Beta 3.4: dashboard pada player melalui kabel USB, dan page Tetapan baharu pada telefon](gambar/beta3.4.png)
+### 🗺️ Page Peta
 
-### 🔌 Adapter kabel USB
+Jalan di hadapan sentiasa ke atas, dengan jejak berwarna mengikut kelajuan kereta. Taip nama tempat dan tekan **Pergi**: Waze atau Google Maps memberi arah, manakala coolant dan boost kekal kelihatan di atasnya.
 
-Adapter ELM327 jenis kabel USB kini boleh disambungkan terus pada player atau telefon Android. Bluetooth tidak diperlukan. Pasangkan kabel, buka **Sambung adapter**, kemudian pilih kabel tersebut.
+### 🎵 Page Media
 
-### ⚡ Bacaan lebih laju
+Kawal lagu daripada Spotify, YouTube Music dan app lain dengan butang besar yang mudah disentuh semasa di dalam kereta.
 
-Pada kereta yang mempunyai beberapa komputer, gauge kini membaca komputer enjin sahaja. Pada dua kereta penguji, bacaan meningkat kira-kira 40%.
+### 🏁 Empat rupa page Utama
 
-### ⚙️ Page Tetapan baharu
+**Bilah**, **Dua dial**, **Lengkung** dan **Litar**, dengan susunan tersendiri untuk CFE Turbo dan NA. Pilih di **Tetapan → Paparan**. Menu disorok semasa memandu supaya gauge memenuhi skrin.
 
-Tetapan kini disusun dalam **tujuh kumpulan** yang muat dalam satu skrin. Butang **Salin laporan** pula berada di bahagian atas page Adapter.
+### 🕒 Jam dan tarikh
 
-### 🔄 Pembetulan
+Besar dan jelas di bar atas, pada setiap page.
 
-- Kelajuan tidak lagi hilang selama beberapa minit selepas sambungan lemah seketika.
-- Amaran enjin terlalu panas tidak lagi terhenti seketika pada adapter yang perlahan.
-- Senarai data tidak lagi kosong pada sesetengah adapter.
-- App memaklumkan apabila adapter tidak menjawab seperti ELM327.
+### 📡 Laporan online dan imbasan penuh
 
-### 🧪 Percubaan: K-line
+Hantar laporan terus dari app supaya masalah dapat dibaiki lebih cepat. Laporan dihantar **hanya dengan kebenaran anda** dan tidak mengandungi lokasi atau rekod trip.
 
-Jika ECU tidak ditemui melalui carian biasa, app mencuba K-line secara terus. Fungsi ini belum terbukti pada mana-mana kereta.
+### 🔔 Notis kod fault baharu
 
-> Kabel USB dan bacaan yang lebih laju telah dicuba oleh penguji pada kereta sebenar melalui versi percubaan. Pembetulan, K-line dan page Tetapan telah diuji dengan kereta simulasi dan emulator sahaja. Sila hantar **Salin laporan** daripada kereta anda.
+Notis senyap apabila kod aktif yang baharu ditemui.
+
+> Fungsi baharu telah diuji dengan ujian automatik, emulator, kereta simulasi dan sebuah telefon sebenar. Kami menunggu laporan daripada kereta anda: buka **Adapter → Hantar laporan → Imbasan penuh**, dengan enjin hidup dan kereta berhenti.
 
 📋 **[Senarai penuh perubahan](CHANGELOG.md)**
 
 <details><summary>Semak ketulenan fail (SHA-256)</summary>
 
-`b40f062d8fc54b8f2917d88026500584db177ce91c97a64a56ea23fbb4a6bd9c`
+`e1854f5e3b3c9bb784210b8518d1e7ba7d833b345e768ce144a853a809249082`
 
 </details>
 <!-- /versi -->
 
 ## 🏁 Fungsi utama
 
-- **Dashboard masa nyata:** RPM, kelajuan, boost atau beban enjin, suhu dan voltan bateri, dengan page, gauge dan unit pilihan anda sendiri.
+- **Dashboard masa nyata:** RPM, kelajuan, boost atau beban enjin, suhu dan voltan bateri, dengan empat rupa page Utama serta page, gauge dan unit pilihan anda sendiri.
+- **Peta:** jalan di hadapan dan jejak mengikut kelajuan. Arah jalan dibuka dalam Waze atau Google Maps, dengan kotak coolant dan boost di atasnya.
+- **Media:** kawal lagu daripada app lain tanpa meninggalkan dashboard.
 - **Rekod trip:** direkod secara automatik, dengan graf dan main semula.
 - **Pemasa pecutan:** 0–60, 0–100 dan 80–120 km/h.
 - **Kos minyak dan peringatan servis:** dikira daripada setiap trip anda.
 - **Pembantu turbo:** panduan semasa enjin masih sejuk dan selepas boost tinggi.
 - **Bluetooth atau kabel USB:** pilih adapter yang sesuai dengan player atau telefon anda.
 - **Amaran pilihan:** had kelajuan dan boost yang anda tetapkan sendiri.
-- **Kod fault:** baca dan fahami kod daripada ECU.
+- **Kod fault:** baca dan fahami kod daripada ECU, dengan notis senyap apabila kod baharu muncul.
 - **Bahasa Melayu dan English**, dengan susun atur melintang untuk player kereta.
 
 ## 📲 Cara memasang
@@ -77,11 +78,11 @@ Versi baharu boleh dipasang terus di atas versi lama. Page, tetapan dan rekod tr
 
 ## 🔄 Update
 
-**Pengguna 1.0-beta2.1 hingga Beta 3.3:** Beta 3.4 ditawarkan dalam app. Jika notis belum muncul, tekan **Tetapan → Semak update**.
+**Pengguna 1.0-beta2.1 hingga Beta 3.4:** Beta 3.5 ditawarkan dalam app. Jika notis belum muncul, tekan **Tetapan → Semak update**.
 
 **Pengguna 1.0-beta2 dan ke bawah:** pasang versi terkini secara manual **sekali sahaja** menggunakan pautan di atas. Jangan buang app lama, supaya data anda kekal.
 
-Untuk versi seterusnya, app memaklumkan apabila versi baharu tersedia. Tekan **Lihat**, **Muat turun**, kemudian **Pasang**. Anda juga boleh menyemak sendiri melalui **Tetapan → Update & info → Semak update**.
+Untuk versi seterusnya, app memaklumkan apabila versi baharu tersedia. Tekan **Lihat**, **Muat turun**, kemudian **Pasang**. Anda juga boleh menyemak sendiri melalui **Tetapan → Update & laporan → Semak update**.
 
 Android meminta kebenaran memasang pada kali pertama dan mungkin menutup app. Buka semula app untuk menyambung.
 
@@ -91,20 +92,27 @@ Android meminta kebenaran memasang pada kali pertama dan mungkin menutup app. Bu
 - Adapter ELM327 jenis **Bluetooth biasa** atau **kabel USB** (cip FTDI, CH340, CP210x, PL2303 atau CDC). Adapter BLE dan WiFi belum disokong.
 - Untuk Bluetooth, peranti anda perlu boleh pair dengan adapter. Sesetengah player kereta hanya membenarkan pair dengan telefon.
 - Untuk kabel USB, port USB pada peranti perlu menyokong peranti luar (USB host).
-- Dibina untuk Proton Preve dan Suprima S, turbo (CFE) atau NA. Kereta OBD2 lain mungkin berfungsi dengan data standard; setakat ini sebuah Perodua Alza 1.5 telah dilaporkan berfungsi.
+- Dibina untuk Proton Preve dan Suprima S, turbo (CFE) atau NA. Kereta OBD2 lain mungkin berfungsi dengan data standard; setakat ini Perodua Alza 1.5 dan sebuah Proton X50 telah dilaporkan berfungsi.
+- Untuk page Peta: GPS, kebenaran lokasi, internet, dan peranti yang menyokong OpenGL ES 3.0. Bahagian lain app berfungsi tanpa semua ini.
 
 ## 🛡️ Keselamatan dan privasi
 
 - Aplikasi hanya **membaca** data ECU. Satu-satunya arahan yang mengubah sesuatu ialah memadam kod fault, dan pengesahan diminta dahulu.
-- Rekod trip disimpan dalam peranti anda sahaja, tanpa lokasi GPS.
-- Akses internet digunakan untuk menyemak dan memuat turun update sahaja. Data kereta tidak dihantar.
+- Rekod trip disimpan dalam peranti anda sahaja, tanpa lokasi GPS. Ia tidak dihantar.
+- **Laporan teknikal dihantar hanya selepas anda membenarkannya.** App bertanya sekali, dan jawapan anda boleh ditukar pada bila-bila masa di **Tetapan → Update & laporan**. Laporan memuatkan model peranti dan versi Android, jenis enjin, maklumat adapter, data yang disokong oleh ECU, kelajuan bacaan, suhu coolant biasa dan perbualan dengan adapter, bersama kod rawak yang mewakili peranti anda. Imbasan penuh turut memuatkan kod fault dan bacaan sensor. Kereta dan nama Telegram disertakan hanya jika anda menulisnya.
+- Laporan **tidak** memuatkan lokasi, tempat yang dicari, tajuk lagu, nombor telefon, nombor plat, nombor casis atau alamat Bluetooth. Lihat isinya sendiri di **Kandungan laporan**. Laporan disimpan pada pelayan Supabase di Singapura dan dibaca oleh pembangun app sahaja.
+- **Lokasi** dibaca hanya semasa page Peta dibuka, selepas anda membenarkannya. App tidak menyimpan laluan anda. Gambar peta dimuat turun daripada OpenFreeMap, jadi pelayan itu mengetahui kawasan peta yang dibuka. Carian tempat dihantar kepada Photon (komoot) bersama kawasan anda secara kasar, kira-kira 11 km.
+- **Akses notifikasi** untuk page Media digunakan bagi mendapatkan maklumat lagu sahaja. Notifikasi anda tidak dibaca.
+- Selain itu, internet digunakan untuk menyemak dan memuat turun update.
 - Kuasa, tork, guna minyak dan kos ialah anggaran. Jangan jadikan aplikasi ini pengganti meter kereta.
 - Jarak trip dikira semasa app bersambung dengan kereta sahaja. Semak odometer dalam app dari semasa ke semasa, dan utamakan buku servis kereta anda.
 - Jangan kendalikan aplikasi semasa memandu. Pemasa pecutan hanya untuk litar atau jalan tertutup.
 
 ## 💬 Maklum balas
 
-Buka page **Adapter**, tunggu ujian selama beberapa saat, kemudian tekan **Salin laporan** di bahagian atas dan hantar dalam kumpulan penguji. Laporan itu memuatkan maklumat adapter, data yang disokong oleh ECU dan perbualan terakhir dengan adapter, tanpa nama, nombor plat atau alamat Bluetooth.
+Buka page **Adapter** dan tekan **Hantar laporan** di bahagian atas. Pilih **Imbasan penuh** semasa enjin hidup dan kereta berhenti, atau **Ringkas** jika kereta tidak dapat disambungkan. App memaparkan nombor laporan; sebutkan nombor itu dalam kumpulan penguji supaya masalah anda mudah dicari.
+
+Anda masih boleh menekan **Salin** dan menampal laporan itu sendiri.
 
 ## ⛽ Sokong projek
 

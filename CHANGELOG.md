@@ -2,7 +2,54 @@
 
 Versi terkini di bahagian atas. Setiap versi boleh dipasang terus di atas versi sebelumnya; page, tetapan dan rekod trip kekal.
 
-> ⚠️ Semua versi beta telah diuji dengan ujian automatik, emulator dan kereta simulasi. Penguji telah menggunakannya pada beberapa buah Proton Preve (CFE turbo dan NA), sebuah Proton Suprima S turbo dan sebuah Perodua Alza 1.5. Lakukan ujian pertama semasa kereta berhenti.
+> ⚠️ Semua versi beta telah diuji dengan ujian automatik, emulator dan kereta simulasi. Penguji telah menggunakannya pada beberapa buah Proton Preve (CFE turbo dan NA), sebuah Proton Suprima S turbo, sebuah Proton X50 dan Perodua Alza 1.5. Lakukan ujian pertama semasa kereta berhenti.
+
+## 1.0-beta3.5
+
+**29 Disember 2026** | [Muat turun APK](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.5.apk)
+
+### 🗺️ Page Peta
+
+- Peta memenuhi hampir seluruh skrin dengan jalan di hadapan sentiasa ke atas. Sentuh kompas untuk utara ke atas.
+- Jejak di belakang kereta dilukis sebagai bilah yang berwarna mengikut kelajuan. Nama jalan dan nombor laluan dipaparkan di sudut atas.
+- Warna peta bertukar sendiri antara siang dan malam.
+- **Arah jalan:** pilih Rumah, Kerja, Bengkel atau tempat terakhir, atau taip nama tempat, kemudian tekan **Pergi**. Waze atau Google Maps dibuka dan memberi arah.
+- **Kotak coolant:** coolant dan boost (beban enjin bagi NA) kekal kelihatan di atas Waze atau Google Maps. Kotak menjadi merah apabila enjin terlalu panas.
+- Peta memerlukan internet, GPS dan kebenaran lokasi. Laluan anda tidak disimpan dan tidak masuk dalam laporan.
+
+### 🎵 Page Media
+
+- Kawal lagu daripada Spotify, YouTube Music dan app lain dengan butang besar. Dial bilah bergerak mengikut lagu, dan boleh disentuh untuk melompat ke bahagian lain.
+- Memerlukan akses notifikasi, dibenarkan sekali dalam tetapan Android. App hanya mengambil maklumat lagu.
+- Radio FM dan Bluetooth audio milik player mungkin tidak muncul. Lagu terus daripada USB belum disokong.
+
+### 🏁 Empat rupa page Utama
+
+- **Bilah**, **Dua dial**, **Lengkung** dan **Litar**. Pilih di **Tetapan → Paparan → Rupa page Utama**, dan gabungkan dengan mana-mana tema gauge.
+- Setiap rupa mempunyai susunan sendiri untuk CFE Turbo dan NA: boost bagi turbo, beban enjin bagi NA.
+- Selepas update, page Utama anda menggunakan **Bilah**, yang paling hampir dengan susunan lama.
+- **Menu disorok semasa memandu** supaya gauge memenuhi skrin. Sentuh skrin untuk memaparkannya. Fungsi ini boleh dimatikan di tempat yang sama.
+
+### 🕒 Jam dan tarikh
+
+- Jam dan tarikh besar di bar atas, jauh daripada meter, pada setiap page.
+
+### 📡 Laporan online dan imbasan penuh
+
+- App boleh menghantar laporan teknikal melalui internet, **hanya selepas anda menekan Benarkan**. Pilihan ini boleh ditukar di **Tetapan → Update & laporan**.
+- Butang **Hantar laporan** pada page Adapter. **Imbasan penuh** membaca adapter, kod fault dan setiap sensor yang disokong oleh kereta, semasa enjin hidup dan kereta berhenti.
+- Tiada lokasi, nombor telefon, nombor plat atau rekod trip dalam laporan. Lihat isinya di **Kandungan laporan**.
+
+### 🔔 Notis kod fault baharu
+
+- Notis senyap apabila kod aktif yang baharu ditemui, sekali bagi setiap kod, semasa kereta berhenti. Boleh dimatikan di **Tetapan → Amaran pilihan**.
+
+### 🔄 Pembetulan
+
+- Data kereta demo tidak lagi masuk dalam laporan selepas mod demo ditutup.
+- "Turbo sedia" tidak lagi memenuhi skrin sepanjang perjalanan. Panduan muncul hanya apabila ada sesuatu untuk diikuti.
+
+Muat turun kini 9.5 MB (sebelum ini 1.7 MB) kerana app membawa enjin peta. Fungsi baharu telah diuji dengan ujian automatik, emulator, kereta simulasi dan sebuah telefon sebenar. Kami menunggu laporan daripada kereta anda.
 
 ## 1.0-beta3.4
 
