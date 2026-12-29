@@ -15,6 +15,8 @@ CFE Monitor boleh digunakan secara percuma. Jika bermanfaat, anda boleh [menyoko
 
 **[Muat turun CFE-Monitor-1.0-beta3.5.apk](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.5.apk)** (9.5 MB, 29 Disember 2026)
 
+![Beta 3.5: empat rupa page Utama, page Peta dan page Media pada player kereta](gambar/beta3.5.png)
+
 ### 🗺️ Page Peta
 
 Jalan di hadapan sentiasa ke atas, dengan jejak berwarna mengikut kelajuan kereta. Taip nama tempat dan tekan **Pergi**: Waze atau Google Maps memberi arah, manakala coolant dan boost kekal kelihatan di atasnya.

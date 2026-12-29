@@ -8,6 +8,8 @@ Versi terkini di bahagian atas. Setiap versi boleh dipasang terus di atas versi 
 
 **29 Disember 2026** | [Muat turun APK](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.5.apk)
 
+![Beta 3.5: empat rupa page Utama, page Peta dan page Media pada player kereta](gambar/beta3.5.png)
+
 ### 🗺️ Page Peta
 
 - Peta memenuhi hampir seluruh skrin dengan jalan di hadapan sentiasa ke atas. Sentuh kompas untuk utara ke atas.
