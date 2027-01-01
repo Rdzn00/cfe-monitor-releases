@@ -1,20 +1,20 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0-beta3.5",
-  "apk": "apk/CFE-Monitor-1.0-beta3.5.apk",
-  "size": 9479784,
-  "sha256": "e1854f5e3b3c9bb784210b8518d1e7ba7d833b345e768ce144a853a809249082",
+  "versionCode": 16,
+  "versionName": "1.0-beta3.5.1",
+  "apk": "apk/CFE-Monitor-1.0-beta3.5.1.apk",
+  "size": 9478724,
+  "sha256": "b4b77ad3a7b8a9a9afcd8f97db0895101e232ca2057a9c8a8e93baa84347e5d8",
   "minSdk": 26,
   "notes": [
-    "Dua page baharu: Peta dan Media",
-    "Empat rupa page Utama, dengan jam dan tarikh besar",
-    "Laporan online, dihantar hanya dengan kebenaran anda",
-    "Imbasan penuh dan notis kod fault baharu"
+    "Pembaikan keselamatan. Sila kemas kini sebelum memandu",
+    "Selepas adapter senyap seketika, app memastikan adapter sudah bersedia sebelum bertanya semula kepada kereta",
+    "Sebelum ini, permintaan yang terpotong boleh sampai ke ECU sebagai arahan lain",
+    "Rupa, page, tetapan dan rekod trip anda tidak berubah"
   ],
   "notesEn": [
-    "Two new pages: Map and Media",
-    "Four looks for the main page, with a large clock and date",
-    "Online reports, sent only if you allow it",
-    "Full scan and a notice for new fault codes"
+    "Safety fix. Please update before you drive",
+    "After the adapter goes silent for a moment, the app makes sure it is ready before asking the car again",
+    "Until now, a request that was cut short could reach the ECU as another command",
+    "Your looks, pages, settings and trips stay as they are"
   ]
 }

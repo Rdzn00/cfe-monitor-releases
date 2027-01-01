@@ -11,9 +11,19 @@ CFE Monitor boleh digunakan secara percuma. Jika bermanfaat, anda boleh [menyoko
 > ⚠️ **Peringkat beta.** Aplikasi telah diuji dengan ujian automatik, emulator dan kereta simulasi. Penguji telah menggunakannya pada **beberapa buah Proton Preve** (CFE turbo dan NA), **sebuah Proton Suprima S turbo**, **sebuah Proton X50** dan **Perodua Alza 1.5**. Lakukan ujian pertama semasa kereta berhenti.
 
 <!-- versi -->
-## ⬇️ Versi terkini: 1.0-beta3.5
+## ⬇️ Versi terkini: 1.0-beta3.5.1
 
-**[Muat turun CFE-Monitor-1.0-beta3.5.apk](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.5.apk)** (9.5 MB, 29 Disember 2026)
+**[Muat turun CFE-Monitor-1.0-beta3.5.1.apk](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.5.1.apk)** (9.5 MB, 1 Januari 2027)
+
+### 🛡️ Pembaikan keselamatan
+
+**Semua pengguna digalakkan mengemas kini sebelum memandu.**
+
+Apabila adapter senyap beberapa saat, permintaan app yang seterusnya boleh terpotong dan sampai ke ECU sebagai arahan lain, contohnya reset ECU atau padam kod fault. Dalam laporan yang diterima setakat ini, kes ini dilihat pada sebuah kereta, dan ECU kereta itu menolak arahan tersebut.
+
+Kini app memastikan adapter sudah bersedia sebelum bertanya semula kepada kereta. Rupa, page, tetapan dan rekod trip anda tidak berubah.
+
+## ✨ Fungsi Beta 3.5
 
 ![Beta 3.5: empat rupa page Utama, page Peta dan page Media pada player kereta](gambar/beta3.5.png)
 
@@ -47,7 +57,7 @@ Notis senyap apabila kod aktif yang baharu ditemui.
 
 <details><summary>Semak ketulenan fail (SHA-256)</summary>
 
-`e1854f5e3b3c9bb784210b8518d1e7ba7d833b345e768ce144a853a809249082`
+`b4b77ad3a7b8a9a9afcd8f97db0895101e232ca2057a9c8a8e93baa84347e5d8`
 
 </details>
 <!-- /versi -->
@@ -80,7 +90,7 @@ Versi baharu boleh dipasang terus di atas versi lama. Page, tetapan dan rekod tr
 
 ## 🔄 Update
 
-**Pengguna 1.0-beta2.1 hingga Beta 3.4:** Beta 3.5 ditawarkan dalam app. Jika notis belum muncul, tekan **Tetapan → Semak update**.
+**Pengguna 1.0-beta2.1 hingga Beta 3.5:** Beta 3.5.1 ditawarkan dalam app. Jika notis belum muncul, tekan **Tetapan → Semak update**.
 
 **Pengguna 1.0-beta2 dan ke bawah:** pasang versi terkini secara manual **sekali sahaja** menggunakan pautan di atas. Jangan buang app lama, supaya data anda kekal.
 

@@ -4,6 +4,20 @@ Versi terkini di bahagian atas. Setiap versi boleh dipasang terus di atas versi 
 
 > ⚠️ Semua versi beta telah diuji dengan ujian automatik, emulator dan kereta simulasi. Penguji telah menggunakannya pada beberapa buah Proton Preve (CFE turbo dan NA), sebuah Proton Suprima S turbo, sebuah Proton X50 dan Perodua Alza 1.5. Lakukan ujian pertama semasa kereta berhenti.
 
+## 1.0-beta3.5.1
+
+**1 Januari 2027** | [Muat turun APK](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.5.1.apk)
+
+Satu pembaikan keselamatan sahaja. Sila kemas kini sebelum memandu.
+
+### 🛡️ Dibaiki
+
+- **Permintaan yang terpotong tidak lagi sampai ke ECU.** Apabila adapter senyap beberapa saat dan masih sibuk, adapter membuang huruf pertama permintaan seterusnya dan menghantar bakinya kepada kereta. Permintaan bacaan boleh menjadi arahan lain, contohnya reset ECU atau padam kod fault. Dalam laporan yang diterima setakat ini, kes ini dilihat pada sebuah kereta, dan ECU kereta itu menolak arahan tersebut. Semua versi sebelum ini terjejas, melalui Bluetooth dan kabel USB.
+- App kini memastikan adapter sudah bersedia sebelum bertanya semula kepada kereta. Jawapan yang lewat juga tidak lagi boleh dianggap sebagai jawapan bagi bacaan lain.
+- Gauge masih boleh kosong beberapa saat apabila adapter senyap. Ini disengajakan, supaya bacaan lama tidak kelihatan seperti bacaan semasa.
+
+Pembaikan ini diuji dengan ujian automatik dan adapter simulasi yang diganggu secara rawak, belum dengan kereta sebenar. Rupa, page, tetapan dan rekod trip anda kekal.
+
 ## 1.0-beta3.5
 
 **29 Disember 2026** | [Muat turun APK](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.5.apk)
