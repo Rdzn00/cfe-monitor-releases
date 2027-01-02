@@ -1,20 +1,28 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0-beta3.5.1",
-  "apk": "apk/CFE-Monitor-1.0-beta3.5.1.apk",
-  "size": 9478724,
-  "sha256": "b4b77ad3a7b8a9a9afcd8f97db0895101e232ca2057a9c8a8e93baa84347e5d8",
+  "versionCode": 21,
+  "versionName": "1.0-beta3.6",
+  "apk": "apk/CFE-Monitor-1.0-beta3.6.apk",
+  "size": 11746012,
+  "sha256": "2054e12d98a0ab0a245f6e613ee558299188e542081065e6865ccae6f3c41c86",
   "minSdk": 26,
   "notes": [
-    "Pembaikan keselamatan. Sila kemas kini sebelum memandu",
-    "Selepas adapter senyap seketika, app memastikan adapter sudah bersedia sebelum bertanya semula kepada kereta",
-    "Sebelum ini, permintaan yang terpotong boleh sampai ke ECU sebagai arahan lain",
-    "Rupa, page, tetapan dan rekod trip anda tidak berubah"
+    "Lima meter analog baharu: GT, Hyper, Malam, Lumba dan Krom",
+    "Susun sendiri meter pada page Utama, analog dan digital",
+    "Peta 3D dengan pilihan Auto, Siang atau Malam",
+    "Page Media: lima visualizer di tengah dial dan gambar lagu sebagai latar",
+    "Kereta lain: pilih turbo atau tidak, saiz enjin, petrol atau diesel",
+    "Page Sambung adapter yang baharu, dan bunyi alu-aluan yang boleh ditukar atau dimatikan",
+    "Dibaiki: app berhenti beberapa minit atau tertutup sendiri pada sesetengah peranti",
+    "Termasuk pembaikan keselamatan Beta 3.5.1. Sila kemas kini sebelum memandu"
   ],
   "notesEn": [
-    "Safety fix. Please update before you drive",
-    "After the adapter goes silent for a moment, the app makes sure it is ready before asking the car again",
-    "Until now, a request that was cut short could reach the ECU as another command",
-    "Your looks, pages, settings and trips stay as they are"
+    "Five new analogue gauges: GT, Hyper, Night, Race and Chrome",
+    "Arrange the gauges on the main page yourself, analogue and digital",
+    "3D map with a choice of Auto, Day or Night",
+    "Media page: five visualizers in the middle of the dial, and the song's picture as background",
+    "Other car: choose turbo or not, engine size, petrol or diesel",
+    "New Connect adapter page, and a welcome sound you can change or turn off",
+    "Fixed: the app pausing for minutes or closing by itself on some devices",
+    "Includes the safety fix of Beta 3.5.1. Please update before you drive"
   ]
 }

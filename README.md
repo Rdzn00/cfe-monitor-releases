@@ -11,62 +11,65 @@ CFE Monitor boleh digunakan secara percuma. Jika bermanfaat, anda boleh [menyoko
 > ⚠️ **Peringkat beta.** Aplikasi telah diuji dengan ujian automatik, emulator dan kereta simulasi. Penguji telah menggunakannya pada **beberapa buah Proton Preve** (CFE turbo dan NA), **sebuah Proton Suprima S turbo**, **sebuah Proton X50** dan **Perodua Alza 1.5**. Lakukan ujian pertama semasa kereta berhenti.
 
 <!-- versi -->
-## ⬇️ Versi terkini: 1.0-beta3.5.1
+## ⬇️ Versi terkini: 1.0-beta3.6
 
-**[Muat turun CFE-Monitor-1.0-beta3.5.1.apk](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.5.1.apk)** (9.5 MB, 1 Januari 2027)
+**[Muat turun CFE-Monitor-1.0-beta3.6.apk](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.6.apk)** (11.7 MB, 2 Januari 2027)
 
-### 🛡️ Pembaikan keselamatan
+## ✨ Fungsi baharu Beta 3.6
 
-**Semua pengguna digalakkan mengemas kini sebelum memandu.**
+![Beta 3.6: meter analog, page Media, peta 3D, susun meter, page Sambung adapter dan Kereta lain pada player kereta](gambar/beta3.6.png)
 
-Apabila adapter senyap beberapa saat, permintaan app yang seterusnya boleh terpotong dan sampai ke ECU sebagai arahan lain, contohnya reset ECU atau padam kod fault. Dalam laporan yang diterima setakat ini, kes ini dilihat pada sebuah kereta, dan ECU kereta itu menolak arahan tersebut.
+### 🏎️ Meter analog
 
-Kini app memastikan adapter sudah bersedia sebelum bertanya semula kepada kereta. Rupa, page, tetapan dan rekod trip anda tidak berubah.
+Lima rupa baharu untuk page Utama: **GT**, **Hyper**, **Malam**, **Lumba** dan **Krom**. Pilih di **Tetapan → Paparan → Rupa page Utama → Analog**.
 
-## ✨ Fungsi Beta 3.5
+### 🎛️ Susun meter sendiri
 
-![Beta 3.5: empat rupa page Utama, page Peta dan page Media pada player kereta](gambar/beta3.5.png)
+Tahan meter pada page Utama untuk menukar data, menukar tempat atau memilih susunan lain. Berfungsi pada meter analog dan keempat-empat rupa digital.
 
-### 🗺️ Page Peta
+### 🗺️ Peta 3D
 
-Jalan di hadapan sentiasa ke atas, dengan jejak berwarna mengikut kelajuan kereta. Taip nama tempat dan tekan **Pergi**: Waze atau Google Maps memberi arah, manakala coolant dan boost kekal kelihatan di atasnya.
+Bangunan 3D, dengan pilihan **Auto**, **Siang** atau **Malam**. Paparan 2D masih boleh dipilih. Arah jalan dibuka dalam Waze atau Google Maps seperti biasa.
 
-### 🎵 Page Media
+### 🎵 Page Media yang baharu
 
-Kawal lagu daripada Spotify, YouTube Music dan app lain dengan butang besar yang mudah disentuh semasa di dalam kereta.
+Gambar lagu menjadi latar page, dan lima visualizer boleh dipilih untuk bahagian tengah dial. Tahan bahagian tengah dial untuk menukarnya.
 
-### 🏁 Empat rupa page Utama
+### 🚗 Kereta lain
 
-**Bilah**, **Dua dial**, **Lengkung** dan **Litar**, dengan susunan tersendiri untuk CFE Turbo dan NA. Pilih di **Tetapan → Paparan**. Menu disorok semasa memandu supaya gauge memenuhi skrin.
+Bukan CFE Turbo atau NA? Pilih **Kereta lain**, kemudian tetapkan turbo atau tidak, saiz enjin dan jenis minyak, termasuk diesel.
 
-### 🕒 Jam dan tarikh
+### 🔌 Page Sambung adapter
 
-Besar dan jelas di bar atas, pada setiap page.
+App mencari dan pair adapter Bluetooth untuk anda, dan menunjukkan di mana sambungan terhenti. Belum ada adapter? Mod demo berada pada page yang sama.
 
-### 📡 Laporan online dan imbasan penuh
+### 👋 Bunyi alu-aluan
 
-Hantar laporan terus dari app supaya masalah dapat dibaiki lebih cepat. Laporan dihantar **hanya dengan kebenaran anda** dan tidak mengandungi lokasi atau rekod trip.
+Dimainkan semasa app dibuka, dalam Bahasa Melayu atau English. Tukar atau matikan di **Tetapan → Trip & player**.
 
-### 🔔 Notis kod fault baharu
+### 🛡️ Dibaiki
 
-Notis senyap apabila kod aktif yang baharu ditemui.
+- App tidak lagi berhenti beberapa minit pada sesetengah telefon semasa skrin gelap.
+- App tidak lagi tertutup sendiri apabila dibuka pada player yang sedang sibuk.
+- Pembaikan keselamatan Beta 3.5.1 turut disertakan. **Jika anda masih menggunakan Beta 3.5 atau ke bawah, sila kemas kini sebelum memandu.**
 
-> Fungsi baharu telah diuji dengan ujian automatik, emulator, kereta simulasi dan sebuah telefon sebenar. Kami menunggu laporan daripada kereta anda: buka **Adapter → Hantar laporan → Imbasan penuh**, dengan enjin hidup dan kereta berhenti.
+> Beta 3.6 telah diuji dengan ujian automatik, emulator dan sebuah telefon sebenar, **belum pada kereta sebenar**. Lakukan ujian pertama semasa kereta berhenti, kemudian buka **Adapter → Hantar laporan**.
 
 📋 **[Senarai penuh perubahan](CHANGELOG.md)**
 
 <details><summary>Semak ketulenan fail (SHA-256)</summary>
 
-`b4b77ad3a7b8a9a9afcd8f97db0895101e232ca2057a9c8a8e93baa84347e5d8`
+`2054e12d98a0ab0a245f6e613ee558299188e542081065e6865ccae6f3c41c86`
 
 </details>
 <!-- /versi -->
 
 ## 🏁 Fungsi utama
 
-- **Dashboard masa nyata:** RPM, kelajuan, boost atau beban enjin, suhu dan voltan bateri, dengan empat rupa page Utama serta page, gauge dan unit pilihan anda sendiri.
-- **Peta:** jalan di hadapan dan jejak mengikut kelajuan. Arah jalan dibuka dalam Waze atau Google Maps, dengan kotak coolant dan boost di atasnya.
-- **Media:** kawal lagu daripada app lain tanpa meninggalkan dashboard.
+- **Dashboard masa nyata:** RPM, kelajuan, boost atau beban enjin, suhu dan voltan bateri, dengan empat rupa digital dan lima meter analog. Susun meter, page, gauge dan unit mengikut pilihan anda sendiri.
+- **Peta 3D:** jalan di hadapan dan jejak mengikut kelajuan, siang atau malam. Arah jalan dibuka dalam Waze atau Google Maps, dengan kotak coolant dan boost di atasnya.
+- **Media:** kawal lagu daripada app lain tanpa meninggalkan dashboard, dengan lima visualizer.
+- **Kereta lain:** turbo atau tidak, saiz enjin 0.6 hingga 4.0 L, petrol atau diesel.
 - **Rekod trip:** direkod secara automatik, dengan graf dan main semula.
 - **Pemasa pecutan:** 0–60, 0–100 dan 80–120 km/h.
 - **Kos minyak dan peringatan servis:** dikira daripada setiap trip anda.
@@ -80,17 +83,17 @@ Notis senyap apabila kod aktif yang baharu ditemui.
 
 1. Buka pautan muat turun di atas pada telefon atau player Android anda.
 2. Buka fail APK dan benarkan pemasangan daripada sumber tersebut.
-3. Pilih enjin anda, kemudian cuba **mod demo** dahulu. Adapter tidak diperlukan.
-4. Untuk kereta: pasangkan adapter pada port OBD2 dan pusingkan kunci ke ON.
-   - **Bluetooth:** pair dalam tetapan Bluetooth. Nama biasanya `OBDII`, dan PIN biasanya `1234` atau `0000`.
+3. Pilih enjin anda: **CFE Turbo**, **NA** atau **Kereta lain**.
+4. Page **Sambung adapter** dibuka sendiri. Belum ada adapter? Pilih **mod demo** pada page itu.
+5. Untuk kereta: tutup aplikasi OBD lain, pasangkan adapter pada port OBD2, pusingkan kunci ke ON, kemudian ikut langkah pada page tersebut.
+   - **Bluetooth:** tekan **Cari adapter**. Nama adapter biasanya `OBDII`, dan PIN biasanya `1234` atau `0000`. Jika player anda tidak membenarkannya, pair dahulu dalam tetapan Bluetooth.
    - **Kabel USB:** pasangkan kabel pada player atau telefon, dan benarkan akses apabila Android memintanya.
-5. Tutup aplikasi OBD lain, buka CFE Monitor, tekan **Sambung** dan pilih adapter.
 
 Versi baharu boleh dipasang terus di atas versi lama. Page, tetapan dan rekod trip anda kekal.
 
 ## 🔄 Update
 
-**Pengguna 1.0-beta2.1 hingga Beta 3.5:** Beta 3.5.1 ditawarkan dalam app. Jika notis belum muncul, tekan **Tetapan → Semak update**.
+**Pengguna 1.0-beta2.1 hingga Beta 3.5.1:** Beta 3.6 ditawarkan dalam app. Jika notis belum muncul, tekan **Tetapan → Semak update**.
 
 **Pengguna 1.0-beta2 dan ke bawah:** pasang versi terkini secara manual **sekali sahaja** menggunakan pautan di atas. Jangan buang app lama, supaya data anda kekal.
 
@@ -104,16 +107,20 @@ Android meminta kebenaran memasang pada kali pertama dan mungkin menutup app. Bu
 - Adapter ELM327 jenis **Bluetooth biasa** atau **kabel USB** (cip FTDI, CH340, CP210x, PL2303 atau CDC). Adapter BLE dan WiFi belum disokong.
 - Untuk Bluetooth, peranti anda perlu boleh pair dengan adapter. Sesetengah player kereta hanya membenarkan pair dengan telefon.
 - Untuk kabel USB, port USB pada peranti perlu menyokong peranti luar (USB host).
-- Dibina untuk Proton Preve dan Suprima S, turbo (CFE) atau NA. Kereta OBD2 lain mungkin berfungsi dengan data standard; setakat ini Perodua Alza 1.5 dan sebuah Proton X50 telah dilaporkan berfungsi.
+- Dibina untuk Proton Preve dan Suprima S, turbo (CFE) atau NA, dan turut menyokong model kereta lain yang menggunakan data standard OBD2. Pilih **Kereta lain** untuk kereta tersebut; setakat ini Perodua Alza 1.5 dan sebuah Proton X50 telah dilaporkan berfungsi.
 - Untuk page Peta: GPS, kebenaran lokasi, internet, dan peranti yang menyokong OpenGL ES 3.0. Bahagian lain app berfungsi tanpa semua ini.
 
 ## 🛡️ Keselamatan dan privasi
 
 - Aplikasi hanya **membaca** data ECU. Satu-satunya arahan yang mengubah sesuatu ialah memadam kod fault, dan pengesahan diminta dahulu.
 - Rekod trip disimpan dalam peranti anda sahaja, tanpa lokasi GPS. Ia tidak dihantar.
-- **Laporan teknikal dihantar hanya selepas anda membenarkannya.** App bertanya sekali, dan jawapan anda boleh ditukar pada bila-bila masa di **Tetapan → Update & laporan**. Laporan memuatkan model peranti dan versi Android, jenis enjin, maklumat adapter, data yang disokong oleh ECU, kelajuan bacaan, suhu coolant biasa dan perbualan dengan adapter, bersama kod rawak yang mewakili peranti anda. Imbasan penuh turut memuatkan kod fault dan bacaan sensor. Kereta dan nama Telegram disertakan hanya jika anda menulisnya.
-- Laporan **tidak** memuatkan lokasi, tempat yang dicari, tajuk lagu, nombor telefon, nombor plat, nombor casis atau alamat Bluetooth. Lihat isinya sendiri di **Kandungan laporan**. Laporan disimpan pada pelayan Supabase di Singapura dan dibaca oleh pembangun app sahaja.
+- **Laporan teknikal dihantar hanya selepas anda membenarkannya.** App bertanya sekali, dan jawapan anda boleh ditukar pada bila-bila masa di **Tetapan → Update & laporan**. Laporan memuatkan model peranti dan versi Android, jenis enjin, maklumat adapter, keadaan Bluetooth dan beberapa fungsi app (contohnya visualizer berjaya atau tidak), data yang disokong oleh ECU, kelajuan bacaan, suhu coolant biasa dan perbualan dengan adapter, bersama kod rawak yang mewakili peranti anda. Imbasan penuh turut memuatkan kod fault dan bacaan sensor. Kereta dan nama Telegram disertakan hanya jika anda menulisnya.
+- Laporan **tidak** memuatkan lokasi, tempat yang dicari, tajuk lagu, bunyi, nombor telefon, nombor plat, nombor casis atau alamat Bluetooth. Lihat isinya sendiri di **Kandungan laporan**. Laporan disimpan pada pelayan Supabase di Singapura dan dibaca oleh pembangun app sahaja.
 - **Lokasi** dibaca hanya semasa page Peta dibuka, selepas anda membenarkannya. App tidak menyimpan laluan anda. Gambar peta dimuat turun daripada OpenFreeMap, jadi pelayan itu mengetahui kawasan peta yang dibuka. Carian tempat dihantar kepada Photon (komoot) bersama kawasan anda secara kasar, kira-kira 11 km.
+- **Arah jalan** dibuka dalam Waze atau Google Maps, yang mempunyai dasar privasi sendiri. Arah jalan di dalam app CFE Monitor belum dibuka. Apabila dibuka kelak, titik mula dan destinasi dihantar kepada pelayan laluan FOSSGIS hanya selepas anda bersetuju.
+- **Bluetooth** digunakan untuk mencari, pair dan bersambung dengan adapter. Pada Android 11 dan ke bawah, Android meminta kebenaran lokasi bagi carian itu; kedudukan anda tidak dibaca untuk tujuan ini.
+- **Mikrofon** diminta hanya jika anda memilih visualizer pada page Media. Ini nama yang digunakan oleh Android bagi kebenaran membaca bunyi yang sedang dimainkan. Bunyi itu tidak dirakam, disimpan atau dihantar.
+- **Paparan di atas app lain** digunakan untuk kotak coolant di atas Waze atau Google Maps, dan untuk membuka app sendiri bersama player jika anda menghidupkannya.
 - **Akses notifikasi** untuk page Media digunakan bagi mendapatkan maklumat lagu sahaja. Notifikasi anda tidak dibaca.
 - Selain itu, internet digunakan untuk menyemak dan memuat turun update.
 - Kuasa, tork, guna minyak dan kos ialah anggaran. Jangan jadikan aplikasi ini pengganti meter kereta.
@@ -137,5 +144,7 @@ CFE Monitor dibangunkan oleh pemilik Preve dan boleh digunakan secara percuma. S
 Sokongan adalah sukarela. Semua fungsi app boleh digunakan tanpa bayaran.
 
 ---
+
+Data peta: © penyumbang [OpenStreetMap](https://www.openstreetmap.org/copyright). Terdapat kesilapan pada peta? [Laporkan di OpenStreetMap](https://www.openstreetmap.org/fixthemap).
 
 Projek peribadi, tiada kaitan dengan Proton. Semua gambar menggunakan kereta simulasi dan angka contoh. Kod sumber tidak disertakan di sini.

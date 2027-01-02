@@ -4,6 +4,68 @@ Versi terkini di bahagian atas. Setiap versi boleh dipasang terus di atas versi 
 
 > ⚠️ Semua versi beta telah diuji dengan ujian automatik, emulator dan kereta simulasi. Penguji telah menggunakannya pada beberapa buah Proton Preve (CFE turbo dan NA), sebuah Proton Suprima S turbo, sebuah Proton X50 dan Perodua Alza 1.5. Lakukan ujian pertama semasa kereta berhenti.
 
+## 1.0-beta3.6
+
+**2 Januari 2027** | [Muat turun APK](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.6.apk)
+
+![Beta 3.6: meter analog, page Media, peta 3D, susun meter, page Sambung adapter dan Kereta lain pada player kereta](gambar/beta3.6.png)
+
+### 🏎️ Meter analog
+
+- Lima rupa baharu untuk page Utama: **GT** (kuning, putih atau hitam), **Hyper**, **Malam**, **Lumba** dan **Krom** (siang atau malam). Keempat-empat rupa digital kekal.
+- Setiap rupa mempunyai susunan untuk turbo dan NA. Sentuh meter boost untuk menukar unit.
+
+### 🎛️ Susun meter sendiri
+
+- Tahan meter pada page Utama, atau sentuh pensel di sebelah nama page. Sentuh satu meter untuk menukar datanya, atau seret untuk bertukar tempat.
+- Meter analog: pilih susunan asal, atau satu besar, dua besar, tiga atau enam meter.
+- Rupa digital: data pada setiap tempat boleh ditukar.
+- Amaran merah coolant tetap berfungsi walaupun meter coolant tiada pada page itu.
+
+### 🗺️ Peta 3D
+
+- Bangunan 3D semasa peta didekatkan, dengan pilihan **Auto**, **Siang** atau **Malam**, serta 3D atau 2D.
+- Arah jalan dibuka dalam Waze atau Google Maps seperti biasa. Arah jalan di dalam app sudah disediakan tetapi **belum dibuka**; ia akan dihidupkan kemudian tanpa update app.
+
+### 🎵 Page Media
+
+- Gambar lagu menjadi latar page secara lembut.
+- Lima visualizer untuk bahagian tengah dial: **Bilah**, **Turbin**, **Terowong**, **Sfera** dan **Ombak**. Tahan bahagian tengah dial untuk memilih.
+- Android meminta kebenaran Mikrofon bagi membaca bunyi yang sedang dimainkan. Bunyi itu tidak dirakam, disimpan atau dihantar. Tanpa kebenaran ini, gambar lagu kekal di tengah dial.
+
+### 🚗 Kereta lain dan diesel
+
+- Pilihan enjin baharu, **Kereta lain**: turbo atau tidak, saiz enjin 0.6 hingga 4.0 L, petrol atau diesel. Tukar pada bila-bila masa di **Tetapan → Umum**.
+- Penggunaan minyak, tork dan kuasa dibaca terus daripada ECU jika kereta menyediakannya.
+- Diesel: penggunaan minyak, kuasa dan tork dikosongkan jika ECU tidak memberikannya, kerana kiraan app hanya betul untuk petrol.
+- Jika ECU hanya memberi boost yang diminta, app memaparkannya sebagai **Boost sasaran**.
+
+### 🔌 Page Sambung adapter
+
+- App mencari dan pair adapter Bluetooth sendiri, kemudian menunjukkan di mana sambungan terhenti: telefon, adapter, soket OBD2 atau kereta.
+- Mesej yang lebih jelas untuk kereta lama dan adapter v2.1.
+- Player kereta: selepas sambungan pertama berjaya, app bertanya sekali sama ada mahu dibuka sendiri bersama player. App juga boleh dibuka apabila player bangun daripada tidur.
+
+### 👋 Bunyi alu-aluan
+
+- Dimainkan semasa app dibuka, dengan suara Bahasa Melayu atau English, atau fail bunyi anda sendiri. Tukar, perlahankan atau matikan di **Tetapan → Trip & player**.
+
+### ✏️ Paparan
+
+- Butang "Tambah gauge" dan "Ubah page" digantikan dengan satu pensel kecil di sebelah nama page.
+- **Kualiti paparan: Penuh atau Ringan** di **Tetapan → Paparan**. Penuh ialah rupa asal. Ringan untuk player yang kurang lancar.
+- Lukisan gauge lebih ringan dalam kedua-dua pilihan, dengan rupa yang sama.
+
+### 🛡️ Dibaiki
+
+- App tidak lagi berhenti beberapa minit pada sesetengah telefon semasa skrin gelap.
+- App tidak lagi tertutup sendiri apabila dibuka pada player yang sedang sibuk.
+- Senarai data yang tidak dijawab ditanya sekali lagi, supaya bacaan yang disokong kereta tidak hilang.
+- Adapter yang memilih masa menunggu terlalu pendek diberi masa yang tetap, supaya jawapan tidak terlepas.
+- Pembaikan keselamatan Beta 3.5.1 turut disertakan.
+
+Diuji dengan ujian automatik, emulator, kereta simulasi dan sebuah telefon sebenar, **belum pada kereta sebenar**. Page, tetapan dan rekod trip anda kekal.
+
 ## 1.0-beta3.5.1
 
 **1 Januari 2027** | [Muat turun APK](https://github.com/Rdzn00/cfe-monitor-releases/raw/main/apk/CFE-Monitor-1.0-beta3.5.1.apk)
