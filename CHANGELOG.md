@@ -25,7 +25,7 @@ Versi terkini di bahagian atas. Setiap versi boleh dipasang terus di atas versi 
 ### 🗺️ Peta 3D
 
 - Bangunan 3D semasa peta didekatkan, dengan pilihan **Auto**, **Siang** atau **Malam**, serta 3D atau 2D.
-- Arah jalan dibuka dalam Waze atau Google Maps seperti biasa. Arah jalan di dalam app sudah disediakan tetapi **belum dibuka**; ia akan dihidupkan kemudian tanpa update app.
+- **Arah jalan di dalam app** (percubaan, dihidupkan pada 2 Januari 2027 tanpa update app): belum diuji di jalan sebenar dan tidak mengetahui kesesakan. Waze dan Google Maps masih boleh dipilih seperti biasa.
 
 ### 🎵 Page Media
 

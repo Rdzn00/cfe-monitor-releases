@@ -29,7 +29,7 @@ Tahan meter pada page Utama untuk menukar data, menukar tempat atau memilih susu
 
 ### 🗺️ Peta 3D
 
-Bangunan 3D, dengan pilihan **Auto**, **Siang** atau **Malam**. Paparan 2D masih boleh dipilih. Arah jalan dibuka dalam Waze atau Google Maps seperti biasa.
+Bangunan 3D, dengan pilihan **Auto**, **Siang** atau **Malam**. Paparan 2D masih boleh dipilih. Arah jalan boleh diikuti di dalam app (percubaan), atau dalam Waze dan Google Maps seperti biasa.
 
 ### 🎵 Page Media yang baharu
 
@@ -67,7 +67,7 @@ Dimainkan semasa app dibuka, dalam Bahasa Melayu atau English. Tukar atau matika
 ## 🏁 Fungsi utama
 
 - **Dashboard masa nyata:** RPM, kelajuan, boost atau beban enjin, suhu dan voltan bateri, dengan empat rupa digital dan lima meter analog. Susun meter, page, gauge dan unit mengikut pilihan anda sendiri.
-- **Peta 3D:** jalan di hadapan dan jejak mengikut kelajuan, siang atau malam. Arah jalan dibuka dalam Waze atau Google Maps, dengan kotak coolant dan boost di atasnya.
+- **Peta 3D:** jalan di hadapan dan jejak mengikut kelajuan, siang atau malam. Arah jalan di dalam app (percubaan, tanpa maklumat kesesakan), atau dalam Waze dan Google Maps dengan kotak coolant dan boost di atasnya.
 - **Media:** kawal lagu daripada app lain tanpa meninggalkan dashboard, dengan lima visualizer.
 - **Kereta lain:** turbo atau tidak, saiz enjin 0.6 hingga 4.0 L, petrol atau diesel.
 - **Rekod trip:** direkod secara automatik, dengan graf dan main semula.
@@ -117,7 +117,7 @@ Android meminta kebenaran memasang pada kali pertama dan mungkin menutup app. Bu
 - **Laporan teknikal dihantar hanya selepas anda membenarkannya.** App bertanya sekali, dan jawapan anda boleh ditukar pada bila-bila masa di **Tetapan → Update & laporan**. Laporan memuatkan model peranti dan versi Android, jenis enjin, maklumat adapter, keadaan Bluetooth dan beberapa fungsi app (contohnya visualizer berjaya atau tidak), data yang disokong oleh ECU, kelajuan bacaan, suhu coolant biasa dan perbualan dengan adapter, bersama kod rawak yang mewakili peranti anda. Imbasan penuh turut memuatkan kod fault dan bacaan sensor. Kereta dan nama Telegram disertakan hanya jika anda menulisnya.
 - Laporan **tidak** memuatkan lokasi, tempat yang dicari, tajuk lagu, bunyi, nombor telefon, nombor plat, nombor casis atau alamat Bluetooth. Lihat isinya sendiri di **Kandungan laporan**. Laporan disimpan pada pelayan Supabase di Singapura dan dibaca oleh pembangun app sahaja.
 - **Lokasi** dibaca hanya semasa page Peta dibuka, selepas anda membenarkannya. App tidak menyimpan laluan anda. Gambar peta dimuat turun daripada OpenFreeMap, jadi pelayan itu mengetahui kawasan peta yang dibuka. Carian tempat dihantar kepada Photon (komoot) bersama kawasan anda secara kasar, kira-kira 11 km.
-- **Arah jalan** dibuka dalam Waze atau Google Maps, yang mempunyai dasar privasi sendiri. Arah jalan di dalam app CFE Monitor belum dibuka. Apabila dibuka kelak, titik mula dan destinasi dihantar kepada pelayan laluan FOSSGIS hanya selepas anda bersetuju.
+- **Arah jalan di dalam app** menggunakan pelayan laluan FOSSGIS. Titik mula dan destinasi dihantar kepada pelayan itu hanya selepas anda bersetuju. Jika anda memilih Waze atau Google Maps, destinasi diserahkan kepada app itu, yang mempunyai dasar privasi sendiri.
 - **Bluetooth** digunakan untuk mencari, pair dan bersambung dengan adapter. Pada Android 11 dan ke bawah, Android meminta kebenaran lokasi bagi carian itu; kedudukan anda tidak dibaca untuk tujuan ini.
 - **Mikrofon** diminta hanya jika anda memilih visualizer pada page Media. Ini nama yang digunakan oleh Android bagi kebenaran membaca bunyi yang sedang dimainkan. Bunyi itu tidak dirakam, disimpan atau dihantar.
 - **Paparan di atas app lain** digunakan untuk kotak coolant di atas Waze atau Google Maps, dan untuk membuka app sendiri bersama player jika anda menghidupkannya.
